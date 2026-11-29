@@ -1,49 +1,49 @@
 {
   "contract": "dfsrase-public-slate-v1",
-  "generated_at": "2026-11-29T21:00:25.617944+00:00",
+  "generated_at": "2026-11-29T23:30:15.897896+00:00",
   "run_date": "2026-11-29",
-  "window": "afternoon",
+  "window": "final",
   "version": 1,
-  "as_of_timestamp": "2026-11-29T21:00:25.614014+00:00",
+  "as_of_timestamp": "2026-11-29T23:30:15.895732+00:00",
   "previous_night": null,
   "status": "ready",
   "provider": "DraftKings",
   "slate_name": null,
   "free_preview": [
     {
-      "player": "Shaedon Sharpe",
-      "team": "POR",
+      "player": "Ben Simmons",
+      "team": "SAC",
       "salary": 3000,
       "decision": "PLAY",
       "reason": "Strong projected fantasy points per $1,000."
     },
     {
-      "player": "Duncan Robinson",
-      "team": "DET",
-      "salary": 4600,
+      "player": "Moses Moody",
+      "team": "GSW",
+      "salary": 3000,
       "decision": "PLAY",
       "reason": "Strong projected fantasy points per $1,000."
     },
     {
-      "player": "Scottie Barnes",
-      "team": "TOR",
-      "salary": 9100,
+      "player": "Kristaps Porzingis",
+      "team": "GSW",
+      "salary": 3000,
       "decision": "PLAY",
       "reason": "Strong projected fantasy points per $1,000."
     },
     {
-      "player": "Luguentz Dort",
-      "team": "ATL",
-      "salary": 3800,
+      "player": "Jordan Miller",
+      "team": "LAC",
+      "salary": 3000,
       "decision": "PLAY",
       "reason": "Strong projected fantasy points per $1,000."
     },
     {
-      "player": "CJ McCollum",
-      "team": "ATL",
-      "salary": 5600,
-      "decision": "PLAY",
-      "reason": "Strong projected fantasy points per $1,000."
+      "player": "Rui Hachimura",
+      "team": "LAC",
+      "salary": 5700,
+      "decision": "CONSIDER",
+      "reason": "Projection and salary remain in the viable pool."
     }
   ],
   "limitations": [
