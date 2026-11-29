@@ -1,47 +1,75 @@
 {
   "contract": "dfsrase-public-slate-v1",
-  "generated_at": "2026-11-28T23:30:14.574742+00:00",
-  "run_date": "2026-11-28",
-  "window": "final",
+  "generated_at": "2026-11-29T09:05:05.195395+00:00",
+  "run_date": "2026-11-29",
+  "window": "early",
   "version": 1,
-  "as_of_timestamp": "2026-11-28T23:30:14.571527+00:00",
-  "previous_night": null,
+  "as_of_timestamp": "2026-11-29T09:05:05.190512+00:00",
+  "previous_night": {
+    "contract": "dfsrase-public-results-v1",
+    "slate_date": "2026-11-28",
+    "graded_window": "final",
+    "graded_at": "2026-11-29T09:05:01.546927+00:00",
+    "coverage": {
+      "board_rows": 85,
+      "completed_teams": 10
+    },
+    "summary": {
+      "mae": 12.41,
+      "mean_error_actual_minus_projection": -5.188,
+      "best_actual_player": "Kel'el Ware",
+      "best_actual_fantasy_points": 53.1
+    },
+    "featured_result": {
+      "player": "Kel'el Ware",
+      "team": "MIL",
+      "projection": 24.991,
+      "actual_fantasy_points": 53.1,
+      "error": 28.109,
+      "played": true,
+      "decision": "CONSIDER"
+    },
+    "limitations": [
+      "Results are graded against the research scoring profile; this is not contest ROI.",
+      "Players absent from a completed team game are treated as zero fantasy points."
+    ]
+  },
   "status": "ready",
   "provider": "DraftKings",
   "slate_name": null,
   "free_preview": [
     {
-      "player": "Jalen Williams",
-      "team": "OKC",
+      "player": "Shaedon Sharpe",
+      "team": "POR",
       "salary": 3000,
       "decision": "PLAY",
       "reason": "Strong projected fantasy points per $1,000."
     },
     {
-      "player": "Cormac Ryan",
-      "team": "MIL",
-      "salary": 3000,
+      "player": "Duncan Robinson",
+      "team": "DET",
+      "salary": 4600,
       "decision": "PLAY",
       "reason": "Strong projected fantasy points per $1,000."
     },
     {
-      "player": "Cason Wallace",
-      "team": "OKC",
-      "salary": 3000,
+      "player": "Scottie Barnes",
+      "team": "TOR",
+      "salary": 9100,
       "decision": "PLAY",
       "reason": "Strong projected fantasy points per $1,000."
     },
     {
-      "player": "Tyrese Haliburton",
-      "team": "IND",
-      "salary": 8300,
+      "player": "Luguentz Dort",
+      "team": "ATL",
+      "salary": 3800,
       "decision": "PLAY",
       "reason": "Strong projected fantasy points per $1,000."
     },
     {
-      "player": "Chet Holmgren",
-      "team": "OKC",
-      "salary": 6500,
+      "player": "CJ McCollum",
+      "team": "ATL",
+      "salary": 5600,
       "decision": "PLAY",
       "reason": "Strong projected fantasy points per $1,000."
     }
