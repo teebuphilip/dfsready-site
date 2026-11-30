@@ -1,137 +1,66 @@
 {
   "contract": "dfsrase-public-history-index-v1",
   "guest_limit": 10,
-  "download": "final-board-history.csv",
   "dates": [
     {
-      "slate_date": "2026-11-29",
+      "slate_date": "2026-10-26",
       "status": "graded",
       "version": 1,
       "summary": {
-        "mae": 11.506,
-        "mean_error_actual_minus_projection": -5.112,
-        "best_actual_player": "Ayo Dosunmu",
-        "best_actual_fantasy_points": 56.2
-      },
-      "player_count": 57,
-      "path": "2026-11-29.json"
-    },
-    {
-      "slate_date": "2026-11-28",
-      "status": "graded",
-      "version": 1,
-      "summary": {
-        "mae": 12.41,
-        "mean_error_actual_minus_projection": -5.188,
-        "best_actual_player": "Kel'el Ware",
-        "best_actual_fantasy_points": 53.1
-      },
-      "player_count": 85,
-      "path": "2026-11-28.json"
-    },
-    {
-      "slate_date": "2026-11-27",
-      "status": "graded",
-      "version": 1,
-      "summary": {
-        "mae": 8.93,
-        "mean_error_actual_minus_projection": -3.902,
+        "mae": 13.169,
+        "mean_error_actual_minus_projection": -5.308,
         "best_actual_player": "Cooper Flagg",
-        "best_actual_fantasy_points": 81.4
+        "best_actual_fantasy_points": 76.7
       },
-      "player_count": 203,
-      "path": "2026-11-27.json"
+      "player_count": 200
     },
     {
-      "slate_date": "2026-11-25",
+      "slate_date": "2026-10-25",
       "status": "graded",
       "version": 1,
       "summary": {
-        "mae": 9.466,
-        "mean_error_actual_minus_projection": -3.685,
+        "mae": 11.868,
+        "mean_error_actual_minus_projection": -4.491,
+        "best_actual_player": "Cade Cunningham",
+        "best_actual_fantasy_points": 59.6
+      },
+      "player_count": 114
+    },
+    {
+      "slate_date": "2026-10-24",
+      "status": "graded",
+      "version": 1,
+      "summary": {
+        "mae": 12.425,
+        "mean_error_actual_minus_projection": -5.605,
+        "best_actual_player": "Jalen Johnson",
+        "best_actual_fantasy_points": 66.8
+      },
+      "player_count": 142
+    },
+    {
+      "slate_date": "2026-10-22",
+      "status": "graded",
+      "version": 1,
+      "summary": {
+        "mae": 10.744,
+        "mean_error_actual_minus_projection": -6.429,
         "best_actual_player": "Donovan Mitchell",
-        "best_actual_fantasy_points": 58.8
+        "best_actual_fantasy_points": 57.5
       },
-      "player_count": 168,
-      "path": "2026-11-25.json"
+      "player_count": 55
     },
     {
-      "slate_date": "2026-11-24",
+      "slate_date": "2026-10-21",
       "status": "graded",
       "version": 1,
       "summary": {
-        "mae": 7.967,
-        "mean_error_actual_minus_projection": -2.521,
-        "best_actual_player": "Jayson Tatum",
-        "best_actual_fantasy_points": 69.2
+        "mae": 12.407,
+        "mean_error_actual_minus_projection": -5.92,
+        "best_actual_player": "Anthony Edwards",
+        "best_actual_fantasy_points": 70.5
       },
-      "player_count": 85,
-      "path": "2026-11-24.json"
-    },
-    {
-      "slate_date": "2026-11-23",
-      "status": "graded",
-      "version": 1,
-      "summary": {
-        "mae": 9.721,
-        "mean_error_actual_minus_projection": -3.205,
-        "best_actual_player": "Scottie Barnes",
-        "best_actual_fantasy_points": 67.0
-      },
-      "player_count": 230,
-      "path": "2026-11-23.json"
-    },
-    {
-      "slate_date": "2026-11-22",
-      "status": "graded",
-      "version": 1,
-      "summary": {
-        "mae": 10.141,
-        "mean_error_actual_minus_projection": -2.79,
-        "best_actual_player": "Nikola Jokic",
-        "best_actual_fantasy_points": 81.1
-      },
-      "player_count": 143,
-      "path": "2026-11-22.json"
-    },
-    {
-      "slate_date": "2026-11-21",
-      "status": "graded",
-      "version": 1,
-      "summary": {
-        "mae": 10.237,
-        "mean_error_actual_minus_projection": -3.873,
-        "best_actual_player": "Victor Wembanyama",
-        "best_actual_fantasy_points": 101.3
-      },
-      "player_count": 115,
-      "path": "2026-11-21.json"
-    },
-    {
-      "slate_date": "2026-11-20",
-      "status": "graded",
-      "version": 1,
-      "summary": {
-        "mae": 11.227,
-        "mean_error_actual_minus_projection": -4.728,
-        "best_actual_player": "James Harden",
-        "best_actual_fantasy_points": 70.2
-      },
-      "player_count": 167,
-      "path": "2026-11-20.json"
-    },
-    {
-      "slate_date": "2026-11-19",
-      "status": "graded",
-      "version": 1,
-      "summary": {
-        "mae": 11.105,
-        "mean_error_actual_minus_projection": -3.957,
-        "best_actual_player": "Stephon Castle",
-        "best_actual_fantasy_points": 58.2
-      },
-      "player_count": 117,
-      "path": "2026-11-19.json"
+      "player_count": 321
     }
   ],
   "limitations": [
