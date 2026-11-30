@@ -1,43 +1,22 @@
 {
   "contract": "dfsrase-public-slate-v1",
-  "generated_at": "2026-11-30T20:52:39.673326+00:00",
+  "generated_at": "2026-11-30T23:30:16.938115+00:00",
   "run_date": "2026-11-30",
-  "window": "early",
+  "window": "final",
   "version": 1,
-  "as_of_timestamp": "2026-11-30T09:05:04.705974+00:00",
-  "previous_night": {
-    "contract": "dfsrase-public-results-v1",
-    "slate_date": "2026-11-29",
-    "graded_window": "final",
-    "graded_at": "2026-11-30T09:05:01.446587+00:00",
-    "coverage": {
-      "board_rows": 57,
-      "completed_teams": 20
-    },
-    "summary": {
-      "mae": 11.506,
-      "mean_error_actual_minus_projection": -5.112,
-      "best_actual_player": "Ayo Dosunmu",
-      "best_actual_fantasy_points": 56.2
-    },
-    "featured_result": {
-      "player": "Ayo Dosunmu",
-      "team": "MIN",
-      "projection": 35.369,
-      "actual_fantasy_points": 56.2,
-      "error": 20.831,
-      "played": true,
-      "decision": "CONSIDER"
-    },
-    "limitations": [
-      "Results are graded against the research scoring profile; this is not contest ROI.",
-      "Players absent from a completed team game are treated as zero fantasy points."
-    ]
-  },
+  "as_of_timestamp": "2026-11-30T23:30:16.933697+00:00",
+  "previous_night": null,
   "status": "ready",
   "model_version": "dailyengine-v3-historical-context-depth-chart",
   "dbb2_artifact_id": "2026-11-30-dailyengine-v3-historical-context-depth-chart",
-  "runtime_provenance": null,
+  "runtime_provenance": {
+    "repository": "DFSRase",
+    "git_commit": "c2e1c3edbe953b3abb76ebee241d7e63282638f9",
+    "git_ref": "origin/main",
+    "code_worktree_clean": true,
+    "generated_changes_present": true,
+    "generated_by": "scripts/run_daily_operation.py"
+  },
   "provider": "DraftKings",
   "slate_name": null,
   "free_preview": [
