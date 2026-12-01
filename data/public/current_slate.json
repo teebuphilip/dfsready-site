@@ -1,45 +1,17 @@
 {
   "contract": "dfsrase-public-slate-v1",
-  "generated_at": "2026-12-01T09:05:06.249138+00:00",
+  "generated_at": "2026-12-01T21:00:17.505115+00:00",
   "run_date": "2026-12-01",
-  "window": "early",
+  "window": "afternoon",
   "version": 1,
-  "as_of_timestamp": "2026-12-01T09:05:06.242437+00:00",
-  "previous_night": {
-    "contract": "dfsrase-public-results-v1",
-    "slate_date": "2026-11-30",
-    "graded_window": "final",
-    "graded_at": "2026-12-01T09:05:02.483408+00:00",
-    "coverage": {
-      "board_rows": 168,
-      "completed_teams": 14
-    },
-    "summary": {
-      "mae": 10.267,
-      "mean_error_actual_minus_projection": -3.196,
-      "best_actual_player": "Nikola Jokic",
-      "best_actual_fantasy_points": 63.1
-    },
-    "featured_result": {
-      "player": "Nikola Jokic",
-      "team": "DEN",
-      "projection": 53.81,
-      "actual_fantasy_points": 63.1,
-      "error": 9.29,
-      "played": true,
-      "decision": "CONSIDER"
-    },
-    "limitations": [
-      "Results are graded against the research scoring profile; this is not contest ROI.",
-      "Players absent from a completed team game are treated as zero fantasy points."
-    ]
-  },
+  "as_of_timestamp": "2026-12-01T21:00:17.498834+00:00",
+  "previous_night": null,
   "status": "ready",
   "model_version": "dailyengine-v3-historical-context-depth-chart",
   "dbb2_artifact_id": "2026-12-01-dailyengine-v3-historical-context-depth-chart",
   "runtime_provenance": {
     "repository": "DFSRase",
-    "git_commit": "91229de5d06744fbb15f5e8149210f99d6dc280a",
+    "git_commit": "42203817b9b196c8044269e331505913798f7cf7",
     "git_ref": "origin/main",
     "code_worktree_clean": true,
     "generated_changes_present": true,
@@ -49,16 +21,16 @@
   "slate_name": null,
   "free_preview": [
     {
-      "player": "Mark Williams",
-      "team": "PHX",
-      "salary": 4400,
+      "player": "Tyrese Haliburton",
+      "team": "IND",
+      "salary": 8300,
       "decision": "PLAY",
       "reason": "Strong projected fantasy points per $1,000."
     },
     {
-      "player": "Tyrese Haliburton",
-      "team": "IND",
-      "salary": 8300,
+      "player": "Mark Williams",
+      "team": "PHX",
+      "salary": 4400,
       "decision": "PLAY",
       "reason": "Strong projected fantasy points per $1,000."
     },
