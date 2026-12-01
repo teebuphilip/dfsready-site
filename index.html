@@ -15,8 +15,13 @@
     <h1>Know what matters before lock.</h1>
     <p class="lede">DFSReady gives serious NBA DFS players the few decisions worth making today—ranked, explained, updated for news and salary, and finished with legal lineup concepts.</p>
     <div class="actions"><a class="cta" href="slate.html">See today’s spotlight</a><a class="cta secondary" href="premium.html">Get the full board</a></div>
-    <div class="notice"><strong>Launch proof period:</strong> full DFSReady access is free from October 20 through November 30, 2026. The full board becomes subscriber-only December 1. Paid membership is non-refundable; see the billing terms.</div>
+    <div class="notice"><strong>Classic main slate:</strong> MPoD is dated for today and available by noon Eastern. Full plays and the complete review archive are member features.</div>
   </section>
+  <section class="wrap grid two daily-cards">
+    <article class="card" id="mpod-card"><p class="eyebrow">CLASSIC MPoD</p><h2>Today’s Must Play of the Day</h2><p class="muted">The dated Classic selection will be available by noon Eastern.</p><div class="decision warn"><strong>Preparing today’s MPoD</strong><small>Availability is checked before publication.</small></div></article>
+    <article class="card" id="review-card"><p class="eyebrow">LAST NIGHT’S REVIEW</p><h2>Classic slate review</h2><p class="muted">Yesterday’s published MPoD and plays are graded after the slate settles.</p><div class="decision warn"><strong>Review will appear by 8:00 AM Eastern</strong><small>The running record excludes no-action slates.</small></div></article>
+  </section>
+  <section class="wrap card" id="mpod-record-card"><p class="eyebrow">RUNNING MPoD RECORD</p><h2>Classic results, kept simple.</h2><p class="muted">A HIT means the MPoD reached at least 5× its DraftKings salary in research fantasy points. No-action results are excluded.</p><div class="decision"><strong id="mpod-record">Record loading…</strong></div></section>
   <section class="wrap grid three">
     <article class="card"><p class="eyebrow">01 · Save time</p><h2>Start with the short list.</h2><p>Get a focused board instead of opening ten tabs, rebuilding a spreadsheet, and sorting the same players yourself.</p><a href="slate.html">See the public preview →</a></article>
     <article class="card"><p class="eyebrow">02 · Stay current</p><h2>Know what changed.</h2><p>Early, afternoon, and final snapshots track meaningful movement in role, availability, salary, and context.</p><a href="methodology.html">See the workflow →</a></article>
@@ -29,4 +34,14 @@
   <section class="wrap card dark-card"><div><p class="eyebrow">REASONS TO BELIEVE</p><h2>A useful board, with receipts.</h2><p>Every recommendation is tied to a timestamped slate snapshot. We show the public pick, explain the decision, and keep the misses visible. The evidence supports the service; it never pretends to guarantee winnings.</p></div><a class="cta" href="results.html">See the record</a></section>
 </main>
 <footer><div class="wrap footer-grid"><span>DFSReady · daily NBA DFS decisions</span><span><a href="https://delquant.com" target="_blank" rel="noreferrer">Built on DelQuant intelligence</a> · <a href="legal.html">Limitations</a></span></div></footer>
+<script>
+const esc=v=>String(v??'—').replace(/[&<>'"]/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;',"'":'&#39;','"':'&quot;'}[c]));
+const money=v=>v==null?'—':'$'+Number(v).toLocaleString();
+fetch('data/public/mpod-record.json').then(r=>r.ok?r.json():Promise.reject()).then(d=>{
+  const m=d.mpod, r=d.record||{}, review=d.last_night_review;
+  document.getElementById('mpod-record').textContent = `${r.hits||0}-${r.misses||0} · ${r.hit_rate_pct==null?'—':r.hit_rate_pct+'%'} hit rate · ${r.no_actions||0} no-action`;
+  if(m){document.getElementById('mpod-card').innerHTML=`<p class="eyebrow">CLASSIC MPoD · ${esc(m.slate_date)}</p><h2>${esc(m.player)} · ${esc(m.team)}</h2><p class="lede">${esc(m.reason)}</p><p class="muted">Salary ${money(m.salary)} · Projection ${esc(m.projection)} · Available by ${esc(m.available_by)}</p><p><a href="premium.html">Open the full Classic board</a></p>`;}
+  if(review){document.getElementById('review-card').innerHTML=`<p class="eyebrow">LAST NIGHT’S REVIEW · ${esc(review.slate_date)}</p><h2>${esc(review.player)} · ${esc(review.grade)}</h2><p class="lede">${review.actual_fantasy_points==null?'No action recorded.':`${esc(review.actual_fantasy_points)} fantasy points on a ${esc(review.salary)} salary · target ${esc(review.target_fantasy_points)}`}</p><p class="muted">The complete play-by-play review and history are available to members.</p><p><a href="premium.html">See the member review archive</a></p>`;}
+}).catch(()=>{});
+</script>
 </body></html>
