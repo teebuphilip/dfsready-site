@@ -4,6 +4,19 @@
   "download": "final-board-history.csv",
   "dates": [
     {
+      "slate_date": "2026-11-30",
+      "status": "graded",
+      "version": 1,
+      "summary": {
+        "mae": 10.267,
+        "mean_error_actual_minus_projection": -3.196,
+        "best_actual_player": "Nikola Jokic",
+        "best_actual_fantasy_points": 63.1
+      },
+      "player_count": 168,
+      "path": "2026-11-30.json"
+    },
+    {
       "slate_date": "2026-11-29",
       "status": "graded",
       "version": 1,
@@ -119,19 +132,6 @@
       },
       "player_count": 167,
       "path": "2026-11-20.json"
-    },
-    {
-      "slate_date": "2026-11-19",
-      "status": "graded",
-      "version": 1,
-      "summary": {
-        "mae": 11.105,
-        "mean_error_actual_minus_projection": -3.957,
-        "best_actual_player": "Stephon Castle",
-        "best_actual_fantasy_points": 58.2
-      },
-      "player_count": 117,
-      "path": "2026-11-19.json"
     }
   ],
   "limitations": [
