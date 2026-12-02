@@ -1,17 +1,51 @@
 {
   "contract": "dfsrase-public-slate-v1",
-  "generated_at": "2026-12-01T23:30:18.411323+00:00",
-  "run_date": "2026-12-01",
-  "window": "final",
+  "generated_at": "2026-12-02T09:05:05.980461+00:00",
+  "run_date": "2026-12-02",
+  "window": "early",
   "version": 1,
-  "as_of_timestamp": "2026-12-01T23:30:18.406318+00:00",
-  "previous_night": null,
+  "as_of_timestamp": "2026-12-02T09:05:05.970008+00:00",
+  "previous_night": {
+    "contract": "dfsrase-public-results-v1",
+    "slate_date": "2026-12-01",
+    "graded_window": "final",
+    "graded_at": "2026-12-02T09:05:01.999591+00:00",
+    "coverage": {
+      "board_rows": 170,
+      "completed_teams": 16
+    },
+    "summary": {
+      "mae": 8.844,
+      "mean_error_actual_minus_projection": -4.308,
+      "best_actual_player": "Scottie Barnes",
+      "best_actual_fantasy_points": 69.3
+    },
+    "featured_result": {
+      "player": "Scottie Barnes",
+      "team": "TOR",
+      "projection": 53.605,
+      "actual_fantasy_points": 69.3,
+      "error": 15.695,
+      "played": true,
+      "decision": "PLAY",
+      "salary": 9300,
+      "roster_slots": [
+        "PG",
+        "SF"
+      ],
+      "player_status": "unknown"
+    },
+    "limitations": [
+      "Results are graded against the research scoring profile; this is not contest ROI.",
+      "Players absent from a completed team game are treated as zero fantasy points."
+    ]
+  },
   "status": "ready",
   "model_version": "dailyengine-v3-historical-context-depth-chart",
-  "dbb2_artifact_id": "2026-12-01-dailyengine-v3-historical-context-depth-chart",
+  "dbb2_artifact_id": "2026-12-02-dailyengine-v3-historical-context-depth-chart",
   "runtime_provenance": {
     "repository": "DFSRase",
-    "git_commit": "62667efafc9bb30d9c42c736dba240ead429dcd8",
+    "git_commit": "0a3f792119cc4afd62ae6892e53e642098c2a814",
     "git_ref": "origin/main",
     "code_worktree_clean": true,
     "generated_changes_present": true,
@@ -21,37 +55,37 @@
   "slate_name": null,
   "free_preview": [
     {
-      "player": "Tyrese Haliburton",
-      "team": "IND",
-      "salary": 8300,
-      "decision": "PLAY",
-      "reason": "Strong projected fantasy points per $1,000."
-    },
-    {
-      "player": "Mark Williams",
-      "team": "PHX",
-      "salary": 4400,
-      "decision": "PLAY",
-      "reason": "Strong projected fantasy points per $1,000."
-    },
-    {
-      "player": "Amen Thompson",
-      "team": "HOU",
-      "salary": 6700,
-      "decision": "PLAY",
-      "reason": "Strong projected fantasy points per $1,000."
-    },
-    {
-      "player": "Scottie Barnes",
-      "team": "TOR",
-      "salary": 9300,
-      "decision": "PLAY",
-      "reason": "Strong projected fantasy points per $1,000."
-    },
-    {
-      "player": "Jordan Miller",
-      "team": "LAC",
+      "player": "Jalen Williams",
+      "team": "OKC",
       "salary": 3000,
+      "decision": "PLAY",
+      "reason": "Strong projected fantasy points per $1,000."
+    },
+    {
+      "player": "Cason Wallace",
+      "team": "OKC",
+      "salary": 3000,
+      "decision": "PLAY",
+      "reason": "Strong projected fantasy points per $1,000."
+    },
+    {
+      "player": "Chet Holmgren",
+      "team": "OKC",
+      "salary": 6500,
+      "decision": "PLAY",
+      "reason": "Strong projected fantasy points per $1,000."
+    },
+    {
+      "player": "Derik Queen",
+      "team": "NOP",
+      "salary": 5100,
+      "decision": "PLAY",
+      "reason": "Strong projected fantasy points per $1,000."
+    },
+    {
+      "player": "Dominick Barlow",
+      "team": "PHI",
+      "salary": 3700,
       "decision": "PLAY",
       "reason": "Strong projected fantasy points per $1,000."
     }

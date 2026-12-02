@@ -1,0 +1,35 @@
+{
+  "contract": "dfsrase-public-results-v1",
+  "slate_date": "2026-12-01",
+  "graded_window": "final",
+  "graded_at": "2026-12-02T09:05:01.999591+00:00",
+  "coverage": {
+    "board_rows": 170,
+    "completed_teams": 16
+  },
+  "summary": {
+    "mae": 8.844,
+    "mean_error_actual_minus_projection": -4.308,
+    "best_actual_player": "Scottie Barnes",
+    "best_actual_fantasy_points": 69.3
+  },
+  "featured_result": {
+    "player": "Scottie Barnes",
+    "team": "TOR",
+    "projection": 53.605,
+    "actual_fantasy_points": 69.3,
+    "error": 15.695,
+    "played": true,
+    "decision": "PLAY",
+    "salary": 9300,
+    "roster_slots": [
+      "PG",
+      "SF"
+    ],
+    "player_status": "unknown"
+  },
+  "limitations": [
+    "Results are graded against the research scoring profile; this is not contest ROI.",
+    "Players absent from a completed team game are treated as zero fantasy points."
+  ]
+}
