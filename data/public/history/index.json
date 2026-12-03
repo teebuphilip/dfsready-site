@@ -4,6 +4,19 @@
   "download": "final-board-history.csv",
   "dates": [
     {
+      "slate_date": "2026-12-02",
+      "status": "graded",
+      "version": 1,
+      "summary": {
+        "mae": 9.61,
+        "mean_error_actual_minus_projection": -3.445,
+        "best_actual_player": "Luka Doncic",
+        "best_actual_fantasy_points": 93.9
+      },
+      "player_count": 200,
+      "path": "2026-12-02.json"
+    },
+    {
       "slate_date": "2026-12-01",
       "status": "graded",
       "version": 1,
@@ -119,19 +132,6 @@
       },
       "player_count": 143,
       "path": "2026-11-22.json"
-    },
-    {
-      "slate_date": "2026-11-21",
-      "status": "graded",
-      "version": 1,
-      "summary": {
-        "mae": 10.237,
-        "mean_error_actual_minus_projection": -3.873,
-        "best_actual_player": "Victor Wembanyama",
-        "best_actual_fantasy_points": 101.3
-      },
-      "player_count": 115,
-      "path": "2026-11-21.json"
     }
   ],
   "limitations": [
