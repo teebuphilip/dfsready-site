@@ -1,50 +1,17 @@
 {
   "contract": "dfsrase-public-slate-v1",
-  "generated_at": "2026-12-03T09:05:03.830682+00:00",
+  "generated_at": "2026-12-03T21:00:13.376291+00:00",
   "run_date": "2026-12-03",
-  "window": "early",
+  "window": "afternoon",
   "version": 1,
-  "as_of_timestamp": "2026-12-03T09:05:03.826683+00:00",
-  "previous_night": {
-    "contract": "dfsrase-public-results-v1",
-    "slate_date": "2026-12-02",
-    "graded_window": "final",
-    "graded_at": "2026-12-03T09:05:01.533779+00:00",
-    "coverage": {
-      "board_rows": 200,
-      "completed_teams": 18
-    },
-    "summary": {
-      "mae": 9.61,
-      "mean_error_actual_minus_projection": -3.445,
-      "best_actual_player": "Luka Doncic",
-      "best_actual_fantasy_points": 93.9
-    },
-    "featured_result": {
-      "player": "Luka Doncic",
-      "team": "LAL",
-      "projection": 58.629,
-      "actual_fantasy_points": 93.9,
-      "error": 35.271,
-      "played": true,
-      "decision": "PLAY",
-      "salary": 11500,
-      "roster_slots": [
-        "PG"
-      ],
-      "player_status": "unknown"
-    },
-    "limitations": [
-      "Results are graded against the research scoring profile; this is not contest ROI.",
-      "Players absent from a completed team game are treated as zero fantasy points."
-    ]
-  },
+  "as_of_timestamp": "2026-12-03T21:00:13.373458+00:00",
+  "previous_night": null,
   "status": "ready",
   "model_version": "dailyengine-v3-historical-context-depth-chart",
   "dbb2_artifact_id": "2026-12-03-dailyengine-v3-historical-context-depth-chart",
   "runtime_provenance": {
     "repository": "DFSRase",
-    "git_commit": "d2d0cae99f955c07b4a520aebcdb4c19099cbd18",
+    "git_commit": "8031d5228fec26f48748170a19951fd6e70feac6",
     "git_ref": "origin/main",
     "code_worktree_clean": true,
     "generated_changes_present": true,
