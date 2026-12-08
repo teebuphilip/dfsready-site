@@ -1,17 +1,17 @@
 {
   "contract": "dfsrase-public-slate-v1",
-  "generated_at": "2026-12-03T23:30:12.887919+00:00",
-  "run_date": "2026-12-03",
-  "window": "final",
+  "generated_at": "2026-12-08T12:51:53.780447+00:00",
+  "run_date": "2026-12-08",
+  "window": "early",
   "version": 1,
-  "as_of_timestamp": "2026-12-03T23:30:12.884881+00:00",
+  "as_of_timestamp": "2026-12-08T12:51:53.778346+00:00",
   "previous_night": null,
   "status": "ready",
   "model_version": "dailyengine-v3-historical-context-depth-chart",
-  "dbb2_artifact_id": "2026-12-03-dailyengine-v3-historical-context-depth-chart",
+  "dbb2_artifact_id": "2026-12-08-dailyengine-v3-historical-context-depth-chart",
   "runtime_provenance": {
     "repository": "DFSRase",
-    "git_commit": "817d12f576f515e80fec39a5d1806f3aea942ca3",
+    "git_commit": "7ebc61b9cf5bd2894ddfb3a9edcc428c6d09830a",
     "git_ref": "origin/main",
     "code_worktree_clean": true,
     "generated_changes_present": true,
@@ -21,37 +21,37 @@
   "slate_name": null,
   "free_preview": [
     {
-      "player": "Shaedon Sharpe",
-      "team": "POR",
-      "salary": 3000,
+      "player": "Luguentz Dort",
+      "team": "ATL",
+      "salary": 4000,
       "decision": "PLAY",
       "reason": "Strong projected fantasy points per $1,000."
     },
     {
-      "player": "Jamir Watkins",
-      "team": "WAS",
-      "salary": 3000,
+      "player": "Victor Wembanyama",
+      "team": "SAS",
+      "salary": 11800,
       "decision": "PLAY",
       "reason": "Strong projected fantasy points per $1,000."
     },
     {
-      "player": "Justin Champagnie",
-      "team": "WAS",
-      "salary": 3000,
+      "player": "Neemias Queta",
+      "team": "BOS",
+      "salary": 4800,
       "decision": "PLAY",
       "reason": "Strong projected fantasy points per $1,000."
     },
     {
-      "player": "Anthony Davis",
-      "team": "WAS",
+      "player": "Julian Champagnie",
+      "team": "SAS",
+      "salary": 4700,
+      "decision": "PLAY",
+      "reason": "Strong projected fantasy points per $1,000."
+    },
+    {
+      "player": "Jalen Johnson",
+      "team": "ATL",
       "salary": 8700,
-      "decision": "PLAY",
-      "reason": "Strong projected fantasy points per $1,000."
-    },
-    {
-      "player": "Davion Mitchell",
-      "team": "MIA",
-      "salary": 6600,
       "decision": "PLAY",
       "reason": "Strong projected fantasy points per $1,000."
     }
