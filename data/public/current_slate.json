@@ -1,17 +1,17 @@
 {
   "contract": "dfsrase-public-slate-v1",
-  "generated_at": "2026-12-08T12:51:53.780447+00:00",
-  "run_date": "2026-12-08",
+  "generated_at": "2026-12-12T09:05:05.738963+00:00",
+  "run_date": "2026-12-12",
   "window": "early",
   "version": 1,
-  "as_of_timestamp": "2026-12-08T12:51:53.778346+00:00",
+  "as_of_timestamp": "2026-12-12T09:05:05.732742+00:00",
   "previous_night": null,
   "status": "ready",
   "model_version": "dailyengine-v3-historical-context-depth-chart",
-  "dbb2_artifact_id": "2026-12-08-dailyengine-v3-historical-context-depth-chart",
+  "dbb2_artifact_id": "2026-12-12-dailyengine-v3-historical-context-depth-chart",
   "runtime_provenance": {
     "repository": "DFSRase",
-    "git_commit": "7ebc61b9cf5bd2894ddfb3a9edcc428c6d09830a",
+    "git_commit": "e5ec2b31569afb9acdaea2a7d0f695e41f3b20af",
     "git_ref": "origin/main",
     "code_worktree_clean": true,
     "generated_changes_present": true,
@@ -21,37 +21,37 @@
   "slate_name": null,
   "free_preview": [
     {
-      "player": "Luguentz Dort",
-      "team": "ATL",
-      "salary": 4000,
+      "player": "Moses Moody",
+      "team": "GSW",
+      "salary": 3000,
       "decision": "PLAY",
       "reason": "Strong projected fantasy points per $1,000."
     },
     {
-      "player": "Victor Wembanyama",
-      "team": "SAS",
-      "salary": 11800,
+      "player": "Kristaps Porzingis",
+      "team": "GSW",
+      "salary": 3000,
       "decision": "PLAY",
       "reason": "Strong projected fantasy points per $1,000."
     },
     {
-      "player": "Neemias Queta",
-      "team": "BOS",
-      "salary": 4800,
+      "player": "Jamir Watkins",
+      "team": "WAS",
+      "salary": 3000,
       "decision": "PLAY",
       "reason": "Strong projected fantasy points per $1,000."
     },
     {
-      "player": "Julian Champagnie",
-      "team": "SAS",
-      "salary": 4700,
+      "player": "Mark Williams",
+      "team": "PHX",
+      "salary": 4200,
       "decision": "PLAY",
       "reason": "Strong projected fantasy points per $1,000."
     },
     {
-      "player": "Jalen Johnson",
-      "team": "ATL",
-      "salary": 8700,
+      "player": "Justin Champagnie",
+      "team": "WAS",
+      "salary": 3000,
       "decision": "PLAY",
       "reason": "Strong projected fantasy points per $1,000."
     }
