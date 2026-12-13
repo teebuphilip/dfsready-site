@@ -1,17 +1,50 @@
 {
   "contract": "dfsrase-public-slate-v1",
-  "generated_at": "2026-12-12T23:30:20.252677+00:00",
-  "run_date": "2026-12-12",
-  "window": "final",
+  "generated_at": "2026-12-13T09:05:04.961615+00:00",
+  "run_date": "2026-12-13",
+  "window": "early",
   "version": 1,
-  "as_of_timestamp": "2026-12-12T23:30:20.248052+00:00",
-  "previous_night": null,
+  "as_of_timestamp": "2026-12-13T09:05:04.956478+00:00",
+  "previous_night": {
+    "contract": "dfsrase-public-results-v1",
+    "slate_date": "2026-12-12",
+    "graded_window": "final",
+    "graded_at": "2026-12-13T09:05:01.827862+00:00",
+    "coverage": {
+      "board_rows": 172,
+      "completed_teams": 16
+    },
+    "summary": {
+      "mae": 9.357,
+      "mean_error_actual_minus_projection": -4.658,
+      "best_actual_player": "Giannis Antetokounmpo",
+      "best_actual_fantasy_points": 58.7
+    },
+    "featured_result": {
+      "player": "Giannis Antetokounmpo",
+      "team": "MIA",
+      "projection": 58.251,
+      "actual_fantasy_points": 58.7,
+      "error": 0.449,
+      "played": true,
+      "decision": "PLAY",
+      "salary": 10900,
+      "roster_slots": [
+        "PF"
+      ],
+      "player_status": "unknown"
+    },
+    "limitations": [
+      "Results are graded against the research scoring profile; this is not contest ROI.",
+      "Players absent from a completed team game are treated as zero fantasy points."
+    ]
+  },
   "status": "ready",
   "model_version": "dailyengine-v3-historical-context-depth-chart",
-  "dbb2_artifact_id": "2026-12-12-dailyengine-v3-historical-context-depth-chart",
+  "dbb2_artifact_id": "2026-12-13-dailyengine-v3-historical-context-depth-chart",
   "runtime_provenance": {
     "repository": "DFSRase",
-    "git_commit": "7db9aeb47d3e9ace1888196cbc163bfbf8f816ce",
+    "git_commit": "9625c26e7f766aed3a7cdae82c8a1b062730969b",
     "git_ref": "origin/main",
     "code_worktree_clean": true,
     "generated_changes_present": true,
@@ -21,37 +54,37 @@
   "slate_name": null,
   "free_preview": [
     {
-      "player": "Moses Moody",
-      "team": "GSW",
+      "player": "Ben Simmons",
+      "team": "SAC",
       "salary": 3000,
       "decision": "PLAY",
       "reason": "Strong projected fantasy points per $1,000."
     },
     {
-      "player": "Kristaps Porzingis",
-      "team": "GSW",
+      "player": "Quenton Jackson",
+      "team": "IND",
       "salary": 3000,
       "decision": "PLAY",
       "reason": "Strong projected fantasy points per $1,000."
     },
     {
-      "player": "Jamir Watkins",
-      "team": "WAS",
+      "player": "Victor Wembanyama",
+      "team": "SAS",
+      "salary": 12000,
+      "decision": "PLAY",
+      "reason": "Strong projected fantasy points per $1,000."
+    },
+    {
+      "player": "Jordan Miller",
+      "team": "LAC",
       "salary": 3000,
       "decision": "PLAY",
       "reason": "Strong projected fantasy points per $1,000."
     },
     {
-      "player": "Mark Williams",
-      "team": "PHX",
-      "salary": 4200,
-      "decision": "PLAY",
-      "reason": "Strong projected fantasy points per $1,000."
-    },
-    {
-      "player": "Justin Champagnie",
-      "team": "WAS",
-      "salary": 3000,
+      "player": "Derik Queen",
+      "team": "NOP",
+      "salary": 4900,
       "decision": "PLAY",
       "reason": "Strong projected fantasy points per $1,000."
     }
