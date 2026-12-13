@@ -1,17 +1,17 @@
 {
   "contract": "dfsrase-public-slate-v1",
-  "generated_at": "2026-12-13T21:00:12.670721+00:00",
+  "generated_at": "2026-12-13T23:30:10.272609+00:00",
   "run_date": "2026-12-13",
-  "window": "afternoon",
+  "window": "final",
   "version": 1,
-  "as_of_timestamp": "2026-12-13T21:00:12.667604+00:00",
+  "as_of_timestamp": "2026-12-13T23:30:10.270206+00:00",
   "previous_night": null,
   "status": "ready",
   "model_version": "dailyengine-v3-historical-context-depth-chart",
   "dbb2_artifact_id": "2026-12-13-dailyengine-v3-historical-context-depth-chart",
   "runtime_provenance": {
     "repository": "DFSRase",
-    "git_commit": "8c55219d6cd2f298298de522a78c79212c4c4a09",
+    "git_commit": "e209e66eca1b89151728b9655e4cdd4a14dae5e7",
     "git_ref": "origin/main",
     "code_worktree_clean": true,
     "generated_changes_present": true,
@@ -23,13 +23,6 @@
     {
       "player": "Ben Simmons",
       "team": "SAC",
-      "salary": 3000,
-      "decision": "PLAY",
-      "reason": "Strong projected fantasy points per $1,000."
-    },
-    {
-      "player": "Quenton Jackson",
-      "team": "IND",
       "salary": 3000,
       "decision": "PLAY",
       "reason": "Strong projected fantasy points per $1,000."
@@ -52,6 +45,13 @@
       "player": "Derik Queen",
       "team": "NOP",
       "salary": 4900,
+      "decision": "PLAY",
+      "reason": "Strong projected fantasy points per $1,000."
+    },
+    {
+      "player": "Julian Champagnie",
+      "team": "SAS",
+      "salary": 4800,
       "decision": "PLAY",
       "reason": "Strong projected fantasy points per $1,000."
     }
