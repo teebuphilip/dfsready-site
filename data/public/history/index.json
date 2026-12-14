@@ -4,6 +4,19 @@
   "download": "final-board-history.csv",
   "dates": [
     {
+      "slate_date": "2026-12-13",
+      "status": "graded",
+      "version": 1,
+      "summary": {
+        "mae": 9.48,
+        "mean_error_actual_minus_projection": -4.567,
+        "best_actual_player": "Victor Wembanyama",
+        "best_actual_fantasy_points": 94.0
+      },
+      "player_count": 52,
+      "path": "2026-12-13.json"
+    },
+    {
       "slate_date": "2026-12-12",
       "status": "graded",
       "version": 1,
@@ -119,19 +132,6 @@
       },
       "player_count": 85,
       "path": "2026-11-24.json"
-    },
-    {
-      "slate_date": "2026-11-23",
-      "status": "graded",
-      "version": 1,
-      "summary": {
-        "mae": 9.721,
-        "mean_error_actual_minus_projection": -3.205,
-        "best_actual_player": "Scottie Barnes",
-        "best_actual_fantasy_points": 67.0
-      },
-      "player_count": 230,
-      "path": "2026-11-23.json"
     }
   ],
   "limitations": [

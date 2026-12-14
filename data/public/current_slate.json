@@ -1,17 +1,50 @@
 {
   "contract": "dfsrase-public-slate-v1",
-  "generated_at": "2026-12-13T23:30:10.272609+00:00",
-  "run_date": "2026-12-13",
-  "window": "final",
+  "generated_at": "2026-12-14T09:05:07.005551+00:00",
+  "run_date": "2026-12-14",
+  "window": "early",
   "version": 1,
-  "as_of_timestamp": "2026-12-13T23:30:10.270206+00:00",
-  "previous_night": null,
+  "as_of_timestamp": "2026-12-14T09:05:06.997320+00:00",
+  "previous_night": {
+    "contract": "dfsrase-public-results-v1",
+    "slate_date": "2026-12-13",
+    "graded_window": "final",
+    "graded_at": "2026-12-14T09:05:01.300326+00:00",
+    "coverage": {
+      "board_rows": 52,
+      "completed_teams": 12
+    },
+    "summary": {
+      "mae": 9.48,
+      "mean_error_actual_minus_projection": -4.567,
+      "best_actual_player": "Victor Wembanyama",
+      "best_actual_fantasy_points": 94.0
+    },
+    "featured_result": {
+      "player": "Victor Wembanyama",
+      "team": "SAS",
+      "projection": 70.781,
+      "actual_fantasy_points": 94.0,
+      "error": 23.219,
+      "played": true,
+      "decision": "PLAY",
+      "salary": 12000,
+      "roster_slots": [
+        "C"
+      ],
+      "player_status": "unknown"
+    },
+    "limitations": [
+      "Results are graded against the research scoring profile; this is not contest ROI.",
+      "Players absent from a completed team game are treated as zero fantasy points."
+    ]
+  },
   "status": "ready",
   "model_version": "dailyengine-v3-historical-context-depth-chart",
-  "dbb2_artifact_id": "2026-12-13-dailyengine-v3-historical-context-depth-chart",
+  "dbb2_artifact_id": "2026-12-14-dailyengine-v3-historical-context-depth-chart",
   "runtime_provenance": {
     "repository": "DFSRase",
-    "git_commit": "e209e66eca1b89151728b9655e4cdd4a14dae5e7",
+    "git_commit": "9d35ab14aaf496d1b95ad37bcdc15a703d1f8972",
     "git_ref": "origin/main",
     "code_worktree_clean": true,
     "generated_changes_present": true,
@@ -21,37 +54,37 @@
   "slate_name": null,
   "free_preview": [
     {
-      "player": "Ben Simmons",
-      "team": "SAC",
+      "player": "Moses Moody",
+      "team": "GSW",
       "salary": 3000,
       "decision": "PLAY",
       "reason": "Strong projected fantasy points per $1,000."
     },
     {
-      "player": "Victor Wembanyama",
-      "team": "SAS",
-      "salary": 12000,
-      "decision": "PLAY",
-      "reason": "Strong projected fantasy points per $1,000."
-    },
-    {
-      "player": "Jordan Miller",
-      "team": "LAC",
+      "player": "Kristaps Porzingis",
+      "team": "GSW",
       "salary": 3000,
       "decision": "PLAY",
       "reason": "Strong projected fantasy points per $1,000."
     },
     {
-      "player": "Derik Queen",
-      "team": "NOP",
-      "salary": 4900,
+      "player": "Jamir Watkins",
+      "team": "WAS",
+      "salary": 3000,
       "decision": "PLAY",
       "reason": "Strong projected fantasy points per $1,000."
     },
     {
-      "player": "Julian Champagnie",
-      "team": "SAS",
-      "salary": 4800,
+      "player": "Justin Champagnie",
+      "team": "WAS",
+      "salary": 3000,
+      "decision": "PLAY",
+      "reason": "Strong projected fantasy points per $1,000."
+    },
+    {
+      "player": "Kyle Kuzma",
+      "team": "MIL",
+      "salary": 5000,
       "decision": "PLAY",
       "reason": "Strong projected fantasy points per $1,000."
     }
