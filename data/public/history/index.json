@@ -4,6 +4,19 @@
   "download": "final-board-history.csv",
   "dates": [
     {
+      "slate_date": "2026-12-14",
+      "status": "graded",
+      "version": 1,
+      "summary": {
+        "mae": 9.805,
+        "mean_error_actual_minus_projection": -3.532,
+        "best_actual_player": "Cooper Flagg",
+        "best_actual_fantasy_points": 68.9
+      },
+      "player_count": 226,
+      "path": "2026-12-14.json"
+    },
+    {
       "slate_date": "2026-12-13",
       "status": "graded",
       "version": 1,
@@ -119,19 +132,6 @@
       },
       "player_count": 168,
       "path": "2026-11-25.json"
-    },
-    {
-      "slate_date": "2026-11-24",
-      "status": "graded",
-      "version": 1,
-      "summary": {
-        "mae": 7.967,
-        "mean_error_actual_minus_projection": -2.521,
-        "best_actual_player": "Jayson Tatum",
-        "best_actual_fantasy_points": 69.2
-      },
-      "player_count": 85,
-      "path": "2026-11-24.json"
     }
   ],
   "limitations": [
