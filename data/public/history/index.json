@@ -4,6 +4,19 @@
   "download": "final-board-history.csv",
   "dates": [
     {
+      "slate_date": "2026-12-15",
+      "status": "graded",
+      "version": 1,
+      "summary": {
+        "mae": 9.234,
+        "mean_error_actual_minus_projection": -5.35,
+        "best_actual_player": "Victor Wembanyama",
+        "best_actual_fantasy_points": 60.9
+      },
+      "player_count": 54,
+      "path": "2026-12-15.json"
+    },
+    {
       "slate_date": "2026-12-14",
       "status": "graded",
       "version": 1,
@@ -119,19 +132,6 @@
       },
       "player_count": 203,
       "path": "2026-11-27.json"
-    },
-    {
-      "slate_date": "2026-11-25",
-      "status": "graded",
-      "version": 1,
-      "summary": {
-        "mae": 9.466,
-        "mean_error_actual_minus_projection": -3.685,
-        "best_actual_player": "Donovan Mitchell",
-        "best_actual_fantasy_points": 58.8
-      },
-      "player_count": 168,
-      "path": "2026-11-25.json"
     }
   ],
   "limitations": [
