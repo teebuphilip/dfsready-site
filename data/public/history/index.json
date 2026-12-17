@@ -4,6 +4,19 @@
   "download": "final-board-history.csv",
   "dates": [
     {
+      "slate_date": "2026-12-16",
+      "status": "graded",
+      "version": 1,
+      "summary": {
+        "mae": 9.399,
+        "mean_error_actual_minus_projection": -4.052,
+        "best_actual_player": "Cooper Flagg",
+        "best_actual_fantasy_points": 77.9
+      },
+      "player_count": 331,
+      "path": "2026-12-16.json"
+    },
+    {
       "slate_date": "2026-12-15",
       "status": "graded",
       "version": 1,
@@ -119,19 +132,6 @@
       },
       "player_count": 85,
       "path": "2026-11-28.json"
-    },
-    {
-      "slate_date": "2026-11-27",
-      "status": "graded",
-      "version": 1,
-      "summary": {
-        "mae": 8.93,
-        "mean_error_actual_minus_projection": -3.902,
-        "best_actual_player": "Cooper Flagg",
-        "best_actual_fantasy_points": 81.4
-      },
-      "player_count": 203,
-      "path": "2026-11-27.json"
     }
   ],
   "limitations": [
