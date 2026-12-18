@@ -1,50 +1,17 @@
 {
   "contract": "dfsrase-public-slate-v1",
-  "generated_at": "2026-12-18T09:05:10.133145+00:00",
+  "generated_at": "2026-12-18T21:00:40.539119+00:00",
   "run_date": "2026-12-18",
-  "window": "early",
+  "window": "afternoon",
   "version": 1,
-  "as_of_timestamp": "2026-12-18T09:05:10.123453+00:00",
-  "previous_night": {
-    "contract": "dfsrase-public-results-v1",
-    "slate_date": "2026-12-17",
-    "graded_window": "final",
-    "graded_at": "2026-12-18T09:05:01.548548+00:00",
-    "coverage": {
-      "board_rows": 86,
-      "completed_teams": 6
-    },
-    "summary": {
-      "mae": 9.82,
-      "mean_error_actual_minus_projection": -4.35,
-      "best_actual_player": "Nikola Jokic",
-      "best_actual_fantasy_points": 64.7
-    },
-    "featured_result": {
-      "player": "Nikola Jokic",
-      "team": "DEN",
-      "projection": 54.837,
-      "actual_fantasy_points": 64.7,
-      "error": 9.863,
-      "played": true,
-      "decision": "CONSIDER",
-      "salary": 11000,
-      "roster_slots": [
-        "C"
-      ],
-      "player_status": "unknown"
-    },
-    "limitations": [
-      "Results are graded against the research scoring profile; this is not contest ROI.",
-      "Players absent from a completed team game are treated as zero fantasy points."
-    ]
-  },
+  "as_of_timestamp": "2026-12-18T21:00:40.527418+00:00",
+  "previous_night": null,
   "status": "ready",
   "model_version": "dailyengine-v3-historical-context-depth-chart",
   "dbb2_artifact_id": "2026-12-18-dailyengine-v3-historical-context-depth-chart",
   "runtime_provenance": {
     "repository": "DFSRase",
-    "git_commit": "4f9a221a3ce8db16e34d1f5d4ef2e7599be7d62f",
+    "git_commit": "cbcbf09d8ef2d93179261777f8f715c21b82d08e",
     "git_ref": "origin/main",
     "code_worktree_clean": true,
     "generated_changes_present": true,
