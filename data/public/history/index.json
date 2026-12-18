@@ -4,6 +4,19 @@
   "download": "final-board-history.csv",
   "dates": [
     {
+      "slate_date": "2026-12-17",
+      "status": "graded",
+      "version": 1,
+      "summary": {
+        "mae": 9.82,
+        "mean_error_actual_minus_projection": -4.35,
+        "best_actual_player": "Nikola Jokic",
+        "best_actual_fantasy_points": 64.7
+      },
+      "player_count": 86,
+      "path": "2026-12-17.json"
+    },
+    {
       "slate_date": "2026-12-16",
       "status": "graded",
       "version": 1,
@@ -119,19 +132,6 @@
       },
       "player_count": 57,
       "path": "2026-11-29.json"
-    },
-    {
-      "slate_date": "2026-11-28",
-      "status": "graded",
-      "version": 1,
-      "summary": {
-        "mae": 12.41,
-        "mean_error_actual_minus_projection": -5.188,
-        "best_actual_player": "Kel'el Ware",
-        "best_actual_fantasy_points": 53.1
-      },
-      "player_count": 85,
-      "path": "2026-11-28.json"
     }
   ],
   "limitations": [
