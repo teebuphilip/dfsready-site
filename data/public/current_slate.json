@@ -1,17 +1,17 @@
 {
   "contract": "dfsrase-public-slate-v1",
-  "generated_at": "2026-12-19T21:00:11.300398+00:00",
+  "generated_at": "2026-12-19T23:30:11.174970+00:00",
   "run_date": "2026-12-19",
-  "window": "afternoon",
+  "window": "final",
   "version": 1,
-  "as_of_timestamp": "2026-12-19T21:00:11.294998+00:00",
+  "as_of_timestamp": "2026-12-19T23:30:11.168246+00:00",
   "previous_night": null,
   "status": "ready",
   "model_version": "dailyengine-v3-historical-context-depth-chart",
   "dbb2_artifact_id": "2026-12-19-dailyengine-v3-historical-context-depth-chart",
   "runtime_provenance": {
     "repository": "DFSRase",
-    "git_commit": "9baf2cc19a35d517c34613d91a161771adffa2df",
+    "git_commit": "21e69a1bb9ecc3e83098e9453b6ab8733b33c843",
     "git_ref": "origin/main",
     "code_worktree_clean": true,
     "generated_changes_present": true,
@@ -21,37 +21,37 @@
   "slate_name": null,
   "free_preview": [
     {
-      "player": "Shaedon Sharpe",
-      "team": "POR",
-      "salary": 3000,
-      "decision": "PLAY",
-      "reason": "Strong projected fantasy points per $1,000."
-    },
-    {
-      "player": "Jalen Suggs",
-      "team": "ORL",
-      "salary": 6200,
-      "decision": "PLAY",
-      "reason": "Strong projected fantasy points per $1,000."
-    },
-    {
-      "player": "CJ McCollum",
-      "team": "ATL",
-      "salary": 5100,
-      "decision": "PLAY",
-      "reason": "Strong projected fantasy points per $1,000."
-    },
-    {
-      "player": "Ryan Kalkbrenner",
-      "team": "CHA",
-      "salary": 3200,
-      "decision": "PLAY",
-      "reason": "Strong projected fantasy points per $1,000."
-    },
-    {
       "player": "Jamal Murray",
       "team": "DEN",
       "salary": 8300,
+      "decision": "PLAY",
+      "reason": "Strong projected fantasy points per $1,000."
+    },
+    {
+      "player": "Cooper Flagg",
+      "team": "DAL",
+      "salary": 10900,
+      "decision": "PLAY",
+      "reason": "Strong projected fantasy points per $1,000."
+    },
+    {
+      "player": "Luka Doncic",
+      "team": "LAL",
+      "salary": 11900,
+      "decision": "PLAY",
+      "reason": "Strong projected fantasy points per $1,000."
+    },
+    {
+      "player": "Austin Reaves",
+      "team": "LAL",
+      "salary": 8400,
+      "decision": "PLAY",
+      "reason": "Strong projected fantasy points per $1,000."
+    },
+    {
+      "player": "Dereck Lively II",
+      "team": "DAL",
+      "salary": 3000,
       "decision": "PLAY",
       "reason": "Strong projected fantasy points per $1,000."
     }
