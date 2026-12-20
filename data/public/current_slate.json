@@ -1,17 +1,17 @@
 {
   "contract": "dfsrase-public-slate-v1",
-  "generated_at": "2026-12-20T21:00:21.269078+00:00",
+  "generated_at": "2026-12-20T23:30:14.650817+00:00",
   "run_date": "2026-12-20",
-  "window": "afternoon",
+  "window": "final",
   "version": 1,
-  "as_of_timestamp": "2026-12-20T21:00:21.264504+00:00",
+  "as_of_timestamp": "2026-12-20T23:30:14.647962+00:00",
   "previous_night": null,
   "status": "ready",
   "model_version": "dailyengine-v3-historical-context-depth-chart",
   "dbb2_artifact_id": "2026-12-20-dailyengine-v3-historical-context-depth-chart",
   "runtime_provenance": {
     "repository": "DFSRase",
-    "git_commit": "144ef978476951eed58f0bad911b45bc831e04e6",
+    "git_commit": "75f220fd6878cd9dd313b93bc29c1fb8579593c3",
     "git_ref": "origin/main",
     "code_worktree_clean": true,
     "generated_changes_present": true,
@@ -20,20 +20,6 @@
   "provider": "DraftKings",
   "slate_name": null,
   "free_preview": [
-    {
-      "player": "Jalen Williams",
-      "team": "OKC",
-      "salary": 3000,
-      "decision": "PLAY",
-      "reason": "Strong projected fantasy points per $1,000."
-    },
-    {
-      "player": "Ben Simmons",
-      "team": "SAC",
-      "salary": 3000,
-      "decision": "PLAY",
-      "reason": "Strong projected fantasy points per $1,000."
-    },
     {
       "player": "Moses Moody",
       "team": "GSW",
@@ -49,8 +35,22 @@
       "reason": "Strong projected fantasy points per $1,000."
     },
     {
-      "player": "Cason Wallace",
-      "team": "OKC",
+      "player": "Quenton Jackson",
+      "team": "IND",
+      "salary": 3000,
+      "decision": "PLAY",
+      "reason": "Strong projected fantasy points per $1,000."
+    },
+    {
+      "player": "Kyle Kuzma",
+      "team": "MIL",
+      "salary": 4800,
+      "decision": "PLAY",
+      "reason": "Strong projected fantasy points per $1,000."
+    },
+    {
+      "player": "Jordan Miller",
+      "team": "LAC",
       "salary": 3000,
       "decision": "PLAY",
       "reason": "Strong projected fantasy points per $1,000."
