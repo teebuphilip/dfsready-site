@@ -1,51 +1,17 @@
 {
   "contract": "dfsrase-public-slate-v1",
-  "generated_at": "2026-12-20T09:05:06.077739+00:00",
+  "generated_at": "2026-12-20T21:00:21.269078+00:00",
   "run_date": "2026-12-20",
-  "window": "early",
+  "window": "afternoon",
   "version": 1,
-  "as_of_timestamp": "2026-12-20T09:05:06.071356+00:00",
-  "previous_night": {
-    "contract": "dfsrase-public-results-v1",
-    "slate_date": "2026-12-19",
-    "graded_window": "final",
-    "graded_at": "2026-12-20T09:05:01.512691+00:00",
-    "coverage": {
-      "board_rows": 51,
-      "completed_teams": 8
-    },
-    "summary": {
-      "mae": 11.027,
-      "mean_error_actual_minus_projection": -3.0,
-      "best_actual_player": "Cooper Flagg",
-      "best_actual_fantasy_points": 83.4
-    },
-    "featured_result": {
-      "player": "Cooper Flagg",
-      "team": "DAL",
-      "projection": 59.134,
-      "actual_fantasy_points": 83.4,
-      "error": 24.266,
-      "played": true,
-      "decision": "PLAY",
-      "salary": 10900,
-      "roster_slots": [
-        "PG",
-        "SF"
-      ],
-      "player_status": "unknown"
-    },
-    "limitations": [
-      "Results are graded against the research scoring profile; this is not contest ROI.",
-      "Players absent from a completed team game are treated as zero fantasy points."
-    ]
-  },
+  "as_of_timestamp": "2026-12-20T21:00:21.264504+00:00",
+  "previous_night": null,
   "status": "ready",
   "model_version": "dailyengine-v3-historical-context-depth-chart",
   "dbb2_artifact_id": "2026-12-20-dailyengine-v3-historical-context-depth-chart",
   "runtime_provenance": {
     "repository": "DFSRase",
-    "git_commit": "5a220d96ba3178b736aeda9a1cf038117f7471ec",
+    "git_commit": "144ef978476951eed58f0bad911b45bc831e04e6",
     "git_ref": "origin/main",
     "code_worktree_clean": true,
     "generated_changes_present": true,
