@@ -1,0 +1,35 @@
+{
+  "contract": "dfsrase-public-results-v1",
+  "slate_date": "2026-12-20",
+  "graded_window": "final",
+  "graded_at": "2026-12-21T09:05:01.237310+00:00",
+  "coverage": {
+    "board_rows": 86,
+    "completed_teams": 20
+  },
+  "summary": {
+    "mae": 10.259,
+    "mean_error_actual_minus_projection": -3.504,
+    "best_actual_player": "Jayson Tatum",
+    "best_actual_fantasy_points": 57.8
+  },
+  "featured_result": {
+    "player": "Jayson Tatum",
+    "team": "BOS",
+    "projection": 54.944,
+    "actual_fantasy_points": 57.8,
+    "error": 2.856,
+    "played": true,
+    "decision": "PLAY",
+    "salary": 10600,
+    "roster_slots": [
+      "PF",
+      "SF"
+    ],
+    "player_status": "unknown"
+  },
+  "limitations": [
+    "Results are graded against the research scoring profile; this is not contest ROI.",
+    "Players absent from a completed team game are treated as zero fantasy points."
+  ]
+}
