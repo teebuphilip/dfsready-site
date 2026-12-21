@@ -1,51 +1,17 @@
 {
   "contract": "dfsrase-public-slate-v1",
-  "generated_at": "2026-12-21T09:05:06.016401+00:00",
+  "generated_at": "2026-12-21T21:00:19.676877+00:00",
   "run_date": "2026-12-21",
-  "window": "early",
+  "window": "afternoon",
   "version": 1,
-  "as_of_timestamp": "2026-12-21T09:05:06.008319+00:00",
-  "previous_night": {
-    "contract": "dfsrase-public-results-v1",
-    "slate_date": "2026-12-20",
-    "graded_window": "final",
-    "graded_at": "2026-12-21T09:05:01.237310+00:00",
-    "coverage": {
-      "board_rows": 86,
-      "completed_teams": 20
-    },
-    "summary": {
-      "mae": 10.259,
-      "mean_error_actual_minus_projection": -3.504,
-      "best_actual_player": "Jayson Tatum",
-      "best_actual_fantasy_points": 57.8
-    },
-    "featured_result": {
-      "player": "Jayson Tatum",
-      "team": "BOS",
-      "projection": 54.944,
-      "actual_fantasy_points": 57.8,
-      "error": 2.856,
-      "played": true,
-      "decision": "PLAY",
-      "salary": 10600,
-      "roster_slots": [
-        "PF",
-        "SF"
-      ],
-      "player_status": "unknown"
-    },
-    "limitations": [
-      "Results are graded against the research scoring profile; this is not contest ROI.",
-      "Players absent from a completed team game are treated as zero fantasy points."
-    ]
-  },
+  "as_of_timestamp": "2026-12-21T21:00:19.671243+00:00",
+  "previous_night": null,
   "status": "ready",
   "model_version": "dailyengine-v3-historical-context-depth-chart",
   "dbb2_artifact_id": "2026-12-21-dailyengine-v3-historical-context-depth-chart",
   "runtime_provenance": {
     "repository": "DFSRase",
-    "git_commit": "46a91c3a368dc8a0bac34f3c9e5b1f3541026552",
+    "git_commit": "38ebbafdc8f58834ec6294c7c3482bf96eb6326b",
     "git_ref": "origin/main",
     "code_worktree_clean": true,
     "generated_changes_present": true,
