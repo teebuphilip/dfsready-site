@@ -4,6 +4,19 @@
   "download": "final-board-history.csv",
   "dates": [
     {
+      "slate_date": "2026-12-21",
+      "status": "graded",
+      "version": 1,
+      "summary": {
+        "mae": 10.223,
+        "mean_error_actual_minus_projection": -4.086,
+        "best_actual_player": "LaMelo Ball",
+        "best_actual_fantasy_points": 60.3
+      },
+      "player_count": 223,
+      "path": "2026-12-21.json"
+    },
+    {
       "slate_date": "2026-12-20",
       "status": "graded",
       "version": 1,
@@ -119,19 +132,6 @@
       },
       "player_count": 172,
       "path": "2026-12-12.json"
-    },
-    {
-      "slate_date": "2026-12-02",
-      "status": "graded",
-      "version": 1,
-      "summary": {
-        "mae": 9.61,
-        "mean_error_actual_minus_projection": -3.445,
-        "best_actual_player": "Luka Doncic",
-        "best_actual_fantasy_points": 93.9
-      },
-      "player_count": 200,
-      "path": "2026-12-02.json"
     }
   ],
   "limitations": [
