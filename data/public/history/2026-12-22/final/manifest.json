@@ -1,0 +1,18 @@
+{
+  "contract": "dfsrase-public-window-manifest-v1",
+  "run_date": "2026-12-22",
+  "window": "final",
+  "version": 1,
+  "as_of_timestamp": "2026-12-22T23:30:08.606785+00:00",
+  "private_artifact_sha256": "21609f7825291c2b3f9f3d2abf5d9d19f7dced21ad158cf95cf7ad1a7da2be3d",
+  "runtime_provenance": {
+    "repository": "DFSRase",
+    "git_commit": "3502ae4c3373131beeb672b34ba1a2c3d735e050",
+    "git_ref": "origin/main",
+    "code_worktree_clean": true,
+    "generated_changes_present": true,
+    "generated_by": "scripts/run_daily_operation.py"
+  },
+  "model_version": "dailyengine-v3-historical-context-depth-chart",
+  "dbb2_artifact_id": "2026-12-22-dailyengine-v3-historical-context-depth-chart"
+}
