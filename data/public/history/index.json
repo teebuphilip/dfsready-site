@@ -4,6 +4,19 @@
   "download": "final-board-history.csv",
   "dates": [
     {
+      "slate_date": "2026-12-22",
+      "status": "graded",
+      "version": 1,
+      "summary": {
+        "mae": 12.432,
+        "mean_error_actual_minus_projection": -5.315,
+        "best_actual_player": "Collin Murray-Boyles",
+        "best_actual_fantasy_points": 59.2
+      },
+      "player_count": 80,
+      "path": "2026-12-22.json"
+    },
+    {
       "slate_date": "2026-12-21",
       "status": "graded",
       "version": 1,
@@ -119,19 +132,6 @@
       },
       "player_count": 52,
       "path": "2026-12-13.json"
-    },
-    {
-      "slate_date": "2026-12-12",
-      "status": "graded",
-      "version": 1,
-      "summary": {
-        "mae": 9.357,
-        "mean_error_actual_minus_projection": -4.658,
-        "best_actual_player": "Giannis Antetokounmpo",
-        "best_actual_fantasy_points": 58.7
-      },
-      "player_count": 172,
-      "path": "2026-12-12.json"
     }
   ],
   "limitations": [
