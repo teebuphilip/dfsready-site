@@ -4,6 +4,19 @@
   "download": "final-board-history.csv",
   "dates": [
     {
+      "slate_date": "2026-12-23",
+      "status": "graded",
+      "version": 1,
+      "summary": {
+        "mae": 10.247,
+        "mean_error_actual_minus_projection": -4.303,
+        "best_actual_player": "Deni Avdija",
+        "best_actual_fantasy_points": 63.9
+      },
+      "player_count": 307,
+      "path": "2026-12-23.json"
+    },
+    {
       "slate_date": "2026-12-22",
       "status": "graded",
       "version": 1,
@@ -119,19 +132,6 @@
       },
       "player_count": 226,
       "path": "2026-12-14.json"
-    },
-    {
-      "slate_date": "2026-12-13",
-      "status": "graded",
-      "version": 1,
-      "summary": {
-        "mae": 9.48,
-        "mean_error_actual_minus_projection": -4.567,
-        "best_actual_player": "Victor Wembanyama",
-        "best_actual_fantasy_points": 94.0
-      },
-      "player_count": 52,
-      "path": "2026-12-13.json"
     }
   ],
   "limitations": [
