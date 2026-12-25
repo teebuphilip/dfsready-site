@@ -1,0 +1,853 @@
+{
+  "contract": "dfsrase-public-final-board-history-v1",
+  "slate_date": "2026-12-15",
+  "window": "final",
+  "version": 1,
+  "as_of_timestamp": "2026-12-15T23:30:08.007162+00:00",
+  "status": "graded",
+  "summary": {
+    "mae": 9.234,
+    "mean_error_actual_minus_projection": -5.35,
+    "best_actual_player": "Victor Wembanyama",
+    "best_actual_fantasy_points": 60.9
+  },
+  "coverage": {
+    "board_rows": 54,
+    "completed_teams": 4
+  },
+  "players": [
+    {
+      "player": "Shaedon Sharpe",
+      "team": "POR",
+      "opponent": "DEN",
+      "salary": 3000,
+      "roster_slots": [
+        "PG"
+      ],
+      "projection": 22.871,
+      "decision": "PLAY",
+      "reason": "Strong projected fantasy points per $1,000.",
+      "actual_fantasy_points": 0.0,
+      "error": -22.871,
+      "played": false
+    },
+    {
+      "player": "Victor Wembanyama",
+      "team": "SAS",
+      "opponent": "CLE",
+      "salary": 11700,
+      "roster_slots": [
+        "C"
+      ],
+      "projection": 74.909,
+      "decision": "PLAY",
+      "reason": "Strong projected fantasy points per $1,000.",
+      "actual_fantasy_points": 60.9,
+      "error": -14.009,
+      "played": true
+    },
+    {
+      "player": "Cameron Johnson",
+      "team": "DEN",
+      "opponent": "POR",
+      "salary": 4700,
+      "roster_slots": [
+        "SF",
+        "SG"
+      ],
+      "projection": 27.502,
+      "decision": "PLAY",
+      "reason": "Strong projected fantasy points per $1,000.",
+      "actual_fantasy_points": 21.6,
+      "error": -5.902,
+      "played": true
+    },
+    {
+      "player": "Donovan Mitchell",
+      "team": "CLE",
+      "opponent": "SAS",
+      "salary": 8300,
+      "roster_slots": [
+        "SG"
+      ],
+      "projection": 48.448,
+      "decision": "PLAY",
+      "reason": "Strong projected fantasy points per $1,000.",
+      "actual_fantasy_points": 52.7,
+      "error": 4.252,
+      "played": true
+    },
+    {
+      "player": "Jamal Murray",
+      "team": "DEN",
+      "opponent": "POR",
+      "salary": 8200,
+      "roster_slots": [
+        "PG"
+      ],
+      "projection": 47.133,
+      "decision": "PLAY",
+      "reason": "Strong projected fantasy points per $1,000.",
+      "actual_fantasy_points": 31.4,
+      "error": -15.733,
+      "played": true
+    },
+    {
+      "player": "James Harden",
+      "team": "CLE",
+      "opponent": "SAS",
+      "salary": 7300,
+      "roster_slots": [
+        "PG"
+      ],
+      "projection": 40.599,
+      "decision": "PLAY",
+      "reason": "Strong projected fantasy points per $1,000.",
+      "actual_fantasy_points": 43.5,
+      "error": 2.901,
+      "played": true
+    },
+    {
+      "player": "Evan Mobley",
+      "team": "CLE",
+      "opponent": "SAS",
+      "salary": 6700,
+      "roster_slots": [
+        "C",
+        "PF"
+      ],
+      "projection": 36.473,
+      "decision": "PLAY",
+      "reason": "Strong projected fantasy points per $1,000.",
+      "actual_fantasy_points": 30.6,
+      "error": -5.873,
+      "played": true
+    },
+    {
+      "player": "Christian Braun",
+      "team": "DEN",
+      "opponent": "POR",
+      "salary": 5200,
+      "roster_slots": [
+        "SF",
+        "SG"
+      ],
+      "projection": 27.959,
+      "decision": "PLAY",
+      "reason": "Strong projected fantasy points per $1,000.",
+      "actual_fantasy_points": 24.9,
+      "error": -3.059,
+      "played": true
+    },
+    {
+      "player": "Devin Vassell",
+      "team": "SAS",
+      "opponent": "CLE",
+      "salary": 5500,
+      "roster_slots": [
+        "PF"
+      ],
+      "projection": 29.212,
+      "decision": "PLAY",
+      "reason": "Strong projected fantasy points per $1,000.",
+      "actual_fantasy_points": 21.4,
+      "error": -7.812,
+      "played": true
+    },
+    {
+      "player": "Julian Strawther",
+      "team": "DEN",
+      "opponent": "POR",
+      "salary": 3300,
+      "roster_slots": [
+        "SG"
+      ],
+      "projection": 17.49,
+      "decision": "PLAY",
+      "reason": "Strong projected fantasy points per $1,000.",
+      "actual_fantasy_points": 23.2,
+      "error": 5.71,
+      "played": true
+    },
+    {
+      "player": "Donovan Clingan",
+      "team": "POR",
+      "opponent": "DEN",
+      "salary": 7200,
+      "roster_slots": [
+        "C"
+      ],
+      "projection": 38.136,
+      "decision": "PLAY",
+      "reason": "Strong projected fantasy points per $1,000.",
+      "actual_fantasy_points": 27.1,
+      "error": -11.036,
+      "played": true
+    },
+    {
+      "player": "Scoot Henderson",
+      "team": "POR",
+      "opponent": "DEN",
+      "salary": 5100,
+      "roster_slots": [
+        "PG",
+        "SG"
+      ],
+      "projection": 26.792,
+      "decision": "PLAY",
+      "reason": "Strong projected fantasy points per $1,000.",
+      "actual_fantasy_points": 24.8,
+      "error": -1.992,
+      "played": true
+    },
+    {
+      "player": "Stephon Castle",
+      "team": "SAS",
+      "opponent": "CLE",
+      "salary": 8400,
+      "roster_slots": [
+        "SG"
+      ],
+      "projection": 44.067,
+      "decision": "PLAY",
+      "reason": "Strong projected fantasy points per $1,000.",
+      "actual_fantasy_points": 57.2,
+      "error": 13.133,
+      "played": true
+    },
+    {
+      "player": "Toumani Camara",
+      "team": "POR",
+      "opponent": "DEN",
+      "salary": 5300,
+      "roster_slots": [
+        "SF"
+      ],
+      "projection": 27.49,
+      "decision": "PLAY",
+      "reason": "Strong projected fantasy points per $1,000.",
+      "actual_fantasy_points": 20.8,
+      "error": -6.69,
+      "played": true
+    },
+    {
+      "player": "Sam Merrill",
+      "team": "CLE",
+      "opponent": "SAS",
+      "salary": 3900,
+      "roster_slots": [
+        "SG"
+      ],
+      "projection": 19.812,
+      "decision": "PLAY",
+      "reason": "Strong projected fantasy points per $1,000.",
+      "actual_fantasy_points": 17.4,
+      "error": -2.412,
+      "played": true
+    },
+    {
+      "player": "Peyton Watson",
+      "team": "CLE",
+      "opponent": "SAS",
+      "salary": 5000,
+      "roster_slots": [
+        "PF",
+        "SF"
+      ],
+      "projection": 25.102,
+      "decision": "PLAY",
+      "reason": "Strong projected fantasy points per $1,000.",
+      "actual_fantasy_points": 15.4,
+      "error": -9.702,
+      "played": true
+    },
+    {
+      "player": "Nikola Jokic",
+      "team": "DEN",
+      "opponent": "POR",
+      "salary": 11200,
+      "roster_slots": [
+        "C"
+      ],
+      "projection": 55.385,
+      "decision": "CONSIDER",
+      "reason": "Projection and salary remain in the viable pool.",
+      "actual_fantasy_points": 48.0,
+      "error": -7.385,
+      "played": true
+    },
+    {
+      "player": "Tobias Harris",
+      "team": "SAS",
+      "opponent": "CLE",
+      "salary": 4100,
+      "roster_slots": [
+        "PF"
+      ],
+      "projection": 20.194,
+      "decision": "CONSIDER",
+      "reason": "Projection and salary remain in the viable pool.",
+      "actual_fantasy_points": 27.2,
+      "error": 7.006,
+      "played": true
+    },
+    {
+      "player": "Sidy Cissoko",
+      "team": "POR",
+      "opponent": "DEN",
+      "salary": 3900,
+      "roster_slots": [
+        "SG"
+      ],
+      "projection": 19.144,
+      "decision": "CONSIDER",
+      "reason": "Projection and salary remain in the viable pool.",
+      "actual_fantasy_points": 21.0,
+      "error": 1.856,
+      "played": true
+    },
+    {
+      "player": "Jarrett Allen",
+      "team": "CLE",
+      "opponent": "SAS",
+      "salary": 5800,
+      "roster_slots": [
+        "C"
+      ],
+      "projection": 28.392,
+      "decision": "CONSIDER",
+      "reason": "Projection and salary remain in the viable pool.",
+      "actual_fantasy_points": 35.4,
+      "error": 7.008,
+      "played": true
+    },
+    {
+      "player": "Julian Champagnie",
+      "team": "SAS",
+      "opponent": "CLE",
+      "salary": 4900,
+      "roster_slots": [
+        "SF",
+        "SG"
+      ],
+      "projection": 23.802,
+      "decision": "CONSIDER",
+      "reason": "Projection and salary remain in the viable pool.",
+      "actual_fantasy_points": 13.8,
+      "error": -10.002,
+      "played": true
+    },
+    {
+      "player": "Deni Avdija",
+      "team": "POR",
+      "opponent": "DEN",
+      "salary": 9200,
+      "roster_slots": [
+        "PF",
+        "SF"
+      ],
+      "projection": 43.968,
+      "decision": "CONSIDER",
+      "reason": "Projection and salary remain in the viable pool.",
+      "actual_fantasy_points": 46.6,
+      "error": 2.632,
+      "played": true
+    },
+    {
+      "player": "Marvin Bagley III",
+      "team": "DEN",
+      "opponent": "POR",
+      "salary": 3100,
+      "roster_slots": [
+        "C"
+      ],
+      "projection": 14.663,
+      "decision": "CONSIDER",
+      "reason": "Projection and salary remain in the viable pool.",
+      "actual_fantasy_points": 20.2,
+      "error": 5.537,
+      "played": true
+    },
+    {
+      "player": "Nae'qwan Tomlin",
+      "team": "CLE",
+      "opponent": "SAS",
+      "salary": 3000,
+      "roster_slots": [
+        "PF",
+        "SF"
+      ],
+      "projection": 14.102,
+      "decision": "CONSIDER",
+      "reason": "Projection and salary remain in the viable pool.",
+      "actual_fantasy_points": 0.0,
+      "error": -14.102,
+      "played": false
+    },
+    {
+      "player": "Dylan Harper",
+      "team": "SAS",
+      "opponent": "CLE",
+      "salary": 6900,
+      "roster_slots": [
+        "PG",
+        "SF"
+      ],
+      "projection": 32.172,
+      "decision": "CONSIDER",
+      "reason": "Projection and salary remain in the viable pool.",
+      "actual_fantasy_points": 0.0,
+      "error": -32.172,
+      "played": false
+    },
+    {
+      "player": "Keldon Johnson",
+      "team": "SAS",
+      "opponent": "CLE",
+      "salary": 4200,
+      "roster_slots": [
+        "SF",
+        "SG"
+      ],
+      "projection": 19.071,
+      "decision": "CONSIDER",
+      "reason": "Projection and salary remain in the viable pool.",
+      "actual_fantasy_points": 0.0,
+      "error": -19.071,
+      "played": false
+    },
+    {
+      "player": "Ja Morant",
+      "team": "POR",
+      "opponent": "DEN",
+      "salary": 6500,
+      "roster_slots": [
+        "PG",
+        "SG"
+      ],
+      "projection": 29.357,
+      "decision": "CONSIDER",
+      "reason": "Projection and salary remain in the viable pool.",
+      "actual_fantasy_points": 41.4,
+      "error": 12.043,
+      "played": true
+    },
+    {
+      "player": "De'Aaron Fox",
+      "team": "SAS",
+      "opponent": "CLE",
+      "salary": 6000,
+      "roster_slots": [
+        "PG"
+      ],
+      "projection": 26.057,
+      "decision": "CONSIDER",
+      "reason": "Projection and salary remain in the viable pool.",
+      "actual_fantasy_points": 0.0,
+      "error": -26.057,
+      "played": false
+    },
+    {
+      "player": "DeMar DeRozan",
+      "team": "DEN",
+      "opponent": "POR",
+      "salary": 3900,
+      "roster_slots": [
+        "SF",
+        "SG"
+      ],
+      "projection": 16.39,
+      "decision": "CONSIDER",
+      "reason": "Projection and salary remain in the viable pool.",
+      "actual_fantasy_points": 26.3,
+      "error": 9.91,
+      "played": true
+    },
+    {
+      "player": "Carter Bryant",
+      "team": "SAS",
+      "opponent": "CLE",
+      "salary": 4000,
+      "roster_slots": [
+        "PF",
+        "SF"
+      ],
+      "projection": 15.9,
+      "decision": "CONSIDER",
+      "reason": "Projection and salary remain in the viable pool.",
+      "actual_fantasy_points": 13.1,
+      "error": -2.8,
+      "played": true
+    },
+    {
+      "player": "Aaron Gordon",
+      "team": "DEN",
+      "opponent": "POR",
+      "salary": 4800,
+      "roster_slots": [
+        "C",
+        "PF"
+      ],
+      "projection": 19.015,
+      "decision": "CONSIDER",
+      "reason": "Projection and salary remain in the viable pool.",
+      "actual_fantasy_points": 26.6,
+      "error": 7.585,
+      "played": true
+    },
+    {
+      "player": "Cam Whitmore",
+      "team": "DEN",
+      "opponent": "POR",
+      "salary": 3000,
+      "roster_slots": [
+        "SF"
+      ],
+      "projection": 11.853,
+      "decision": "CONSIDER",
+      "reason": "Projection and salary remain in the viable pool.",
+      "actual_fantasy_points": 0.0,
+      "error": -11.853,
+      "played": false
+    },
+    {
+      "player": "Jrue Holiday",
+      "team": "POR",
+      "opponent": "DEN",
+      "salary": 6200,
+      "roster_slots": [
+        "SF",
+        "SG"
+      ],
+      "projection": 24.032,
+      "decision": "CONSIDER",
+      "reason": "Projection and salary remain in the viable pool.",
+      "actual_fantasy_points": 0.0,
+      "error": -24.032,
+      "played": false
+    },
+    {
+      "player": "Mario Hezonja",
+      "team": "CLE",
+      "opponent": "SAS",
+      "salary": 3100,
+      "roster_slots": [
+        "PF",
+        "SF"
+      ],
+      "projection": 11.714,
+      "decision": "CONSIDER",
+      "reason": "Projection and salary remain in the viable pool.",
+      "actual_fantasy_points": 0.0,
+      "error": -11.714,
+      "played": true
+    },
+    {
+      "player": "Jaylon Tyson",
+      "team": "CLE",
+      "opponent": "SAS",
+      "salary": 4300,
+      "roster_slots": [
+        "PF"
+      ],
+      "projection": 15.317,
+      "decision": "CONSIDER",
+      "reason": "Projection and salary remain in the viable pool.",
+      "actual_fantasy_points": 0.0,
+      "error": -15.317,
+      "played": true
+    },
+    {
+      "player": "Vit Krejci",
+      "team": "POR",
+      "opponent": "DEN",
+      "salary": 3000,
+      "roster_slots": [
+        "PG"
+      ],
+      "projection": 10.331,
+      "decision": "CONSIDER",
+      "reason": "Projection and salary remain in the viable pool.",
+      "actual_fantasy_points": 0.0,
+      "error": -10.331,
+      "played": false
+    },
+    {
+      "player": "Thomas Bryant",
+      "team": "CLE",
+      "opponent": "SAS",
+      "salary": 3000,
+      "roster_slots": [
+        "C"
+      ],
+      "projection": 10.267,
+      "decision": "CONSIDER",
+      "reason": "Projection and salary remain in the viable pool.",
+      "actual_fantasy_points": 0.0,
+      "error": -10.267,
+      "played": true
+    },
+    {
+      "player": "Chris Youngblood",
+      "team": "POR",
+      "opponent": "DEN",
+      "salary": 3000,
+      "roster_slots": [
+        "SF"
+      ],
+      "projection": 9.569,
+      "decision": "CONSIDER",
+      "reason": "Projection and salary remain in the viable pool.",
+      "actual_fantasy_points": 4.5,
+      "error": -5.069,
+      "played": true
+    },
+    {
+      "player": "Luke Kornet",
+      "team": "SAS",
+      "opponent": "CLE",
+      "salary": 3500,
+      "roster_slots": [
+        "C"
+      ],
+      "projection": 10.84,
+      "decision": "CONSIDER",
+      "reason": "Projection and salary remain in the viable pool.",
+      "actual_fantasy_points": 0.0,
+      "error": -10.84,
+      "played": false
+    },
+    {
+      "player": "Tyrese Proctor",
+      "team": "CLE",
+      "opponent": "SAS",
+      "salary": 3700,
+      "roster_slots": [
+        "PG"
+      ],
+      "projection": 11.443,
+      "decision": "CONSIDER",
+      "reason": "Projection and salary remain in the viable pool.",
+      "actual_fantasy_points": 4.2,
+      "error": -7.243,
+      "played": true
+    },
+    {
+      "player": "Spencer Jones",
+      "team": "DEN",
+      "opponent": "POR",
+      "salary": 3000,
+      "roster_slots": [
+        "SF"
+      ],
+      "projection": 8.913,
+      "decision": "CONSIDER",
+      "reason": "Projection and salary remain in the viable pool.",
+      "actual_fantasy_points": 0.0,
+      "error": -8.913,
+      "played": false
+    },
+    {
+      "player": "Harrison Barnes",
+      "team": "SAS",
+      "opponent": "CLE",
+      "salary": 3600,
+      "roster_slots": [
+        "PF",
+        "SF"
+      ],
+      "projection": 10.311,
+      "decision": "CONSIDER",
+      "reason": "Projection and salary remain in the viable pool.",
+      "actual_fantasy_points": 7.9,
+      "error": -2.411,
+      "played": true
+    },
+    {
+      "player": "Micah Potter",
+      "team": "POR",
+      "opponent": "DEN",
+      "salary": 3100,
+      "roster_slots": [
+        "PF"
+      ],
+      "projection": 8.294,
+      "decision": "CONSIDER",
+      "reason": "Projection and salary remain in the viable pool.",
+      "actual_fantasy_points": 0.0,
+      "error": -8.294,
+      "played": true
+    },
+    {
+      "player": "Damian Lillard",
+      "team": "POR",
+      "opponent": "DEN",
+      "salary": 6300,
+      "roster_slots": [
+        "PG"
+      ],
+      "projection": 16.395,
+      "decision": "CONSIDER",
+      "reason": "Projection and salary remain in the viable pool.",
+      "actual_fantasy_points": 0.0,
+      "error": -16.395,
+      "played": true
+    },
+    {
+      "player": "Jordan McLaughlin",
+      "team": "SAS",
+      "opponent": "CLE",
+      "salary": 3400,
+      "roster_slots": [
+        "PG"
+      ],
+      "projection": 8.361,
+      "decision": "CONSIDER",
+      "reason": "Projection and salary remain in the viable pool.",
+      "actual_fantasy_points": 21.2,
+      "error": 12.839,
+      "played": true
+    },
+    {
+      "player": "Tyus Jones",
+      "team": "DEN",
+      "opponent": "POR",
+      "salary": 3000,
+      "roster_slots": [
+        "PG"
+      ],
+      "projection": 7.082,
+      "decision": "CONSIDER",
+      "reason": "Projection and salary remain in the viable pool.",
+      "actual_fantasy_points": 0.0,
+      "error": -7.082,
+      "played": true
+    },
+    {
+      "player": "Jayson Kent",
+      "team": "POR",
+      "opponent": "DEN",
+      "salary": 3600,
+      "roster_slots": [
+        "PF"
+      ],
+      "projection": 8.459,
+      "decision": "CONSIDER",
+      "reason": "Projection and salary remain in the viable pool.",
+      "actual_fantasy_points": 20.5,
+      "error": 12.041,
+      "played": true
+    },
+    {
+      "player": "Craig Porter Jr",
+      "team": "CLE",
+      "opponent": "SAS",
+      "salary": 3000,
+      "roster_slots": [
+        "PG"
+      ],
+      "projection": 5.795,
+      "decision": "CONSIDER",
+      "reason": "Projection and salary remain in the viable pool.",
+      "actual_fantasy_points": 0.0,
+      "error": -5.795,
+      "played": true
+    },
+    {
+      "player": "Zeke Nnaji",
+      "team": "DEN",
+      "opponent": "POR",
+      "salary": 3000,
+      "roster_slots": [
+        "C",
+        "PF"
+      ],
+      "projection": 5.499,
+      "decision": "CONSIDER",
+      "reason": "Projection and salary remain in the viable pool.",
+      "actual_fantasy_points": 0.0,
+      "error": -5.499,
+      "played": true
+    },
+    {
+      "player": "Branden Carlson",
+      "team": "POR",
+      "opponent": "DEN",
+      "salary": 3000,
+      "roster_slots": [
+        "C"
+      ],
+      "projection": 5.42,
+      "decision": "CONSIDER",
+      "reason": "Projection and salary remain in the viable pool.",
+      "actual_fantasy_points": 5.7,
+      "error": 0.28,
+      "played": true
+    },
+    {
+      "player": "Yang Hansen",
+      "team": "POR",
+      "opponent": "DEN",
+      "salary": 3000,
+      "roster_slots": [
+        "C"
+      ],
+      "projection": 4.802,
+      "decision": "CONSIDER",
+      "reason": "Projection and salary remain in the viable pool.",
+      "actual_fantasy_points": 0.0,
+      "error": -4.802,
+      "played": false
+    },
+    {
+      "player": "DaRon Holmes II",
+      "team": "DEN",
+      "opponent": "POR",
+      "salary": 3000,
+      "roster_slots": [
+        "C"
+      ],
+      "projection": 4.711,
+      "decision": "CONSIDER",
+      "reason": "Projection and salary remain in the viable pool.",
+      "actual_fantasy_points": 0.0,
+      "error": -4.711,
+      "played": false
+    },
+    {
+      "player": "David Jones-Garcia",
+      "team": "SAS",
+      "opponent": "CLE",
+      "salary": 3000,
+      "roster_slots": [
+        "PG",
+        "SG"
+      ],
+      "projection": 4.522,
+      "decision": "CONSIDER",
+      "reason": "Projection and salary remain in the viable pool.",
+      "actual_fantasy_points": 0.0,
+      "error": -4.522,
+      "played": true
+    },
+    {
+      "player": "John Tonje",
+      "team": "POR",
+      "opponent": "DEN",
+      "salary": 3000,
+      "roster_slots": [
+        "SF"
+      ],
+      "projection": 4.048,
+      "decision": "CONSIDER",
+      "reason": "Projection and salary remain in the viable pool.",
+      "actual_fantasy_points": 4.2,
+      "error": 0.152,
+      "played": true
+    }
+  ],
+  "limitations": [
+    "Results are graded against the research scoring profile; this is not contest ROI.",
+    "Players absent from a completed team game are treated as zero fantasy points."
+  ]
+}

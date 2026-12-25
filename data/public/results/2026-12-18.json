@@ -1,0 +1,34 @@
+{
+  "contract": "dfsrase-public-results-v1",
+  "slate_date": "2026-12-18",
+  "graded_window": "final",
+  "graded_at": "2026-12-19T09:05:01.985302+00:00",
+  "coverage": {
+    "board_rows": 329,
+    "completed_teams": 24
+  },
+  "summary": {
+    "mae": 10.097,
+    "mean_error_actual_minus_projection": -3.493,
+    "best_actual_player": "Luka Doncic",
+    "best_actual_fantasy_points": 69.9
+  },
+  "featured_result": {
+    "player": "Luka Doncic",
+    "team": "LAL",
+    "projection": 62.289,
+    "actual_fantasy_points": 69.9,
+    "error": 7.611,
+    "played": true,
+    "decision": "PLAY",
+    "salary": 11900,
+    "roster_slots": [
+      "PG"
+    ],
+    "player_status": "unknown"
+  },
+  "limitations": [
+    "Results are graded against the research scoring profile; this is not contest ROI.",
+    "Players absent from a completed team game are treated as zero fantasy points."
+  ]
+}
