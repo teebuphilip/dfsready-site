@@ -1,61 +1,23 @@
 {
   "contract": "dfsrase-public-slate-v1",
-  "generated_at": "2026-12-25T09:05:06.327517+00:00",
-  "run_date": "2026-12-25",
-  "window": "early",
+  "generated_at": "2026-12-25T14:43:35.627340+00:00",
+  "run_date": "2026-10-26",
+  "window": "final",
   "version": 1,
-  "as_of_timestamp": "2026-12-25T09:05:06.319441+00:00",
+  "as_of_timestamp": "2026-10-26T22:30:16.119604+00:00",
   "previous_night": null,
   "status": "ready",
-  "model_version": "dailyengine-v3-historical-context-depth-chart",
-  "dbb2_artifact_id": "2026-12-25-dailyengine-v3-historical-context-depth-chart",
-  "runtime_provenance": {
-    "repository": "DFSRase",
-    "git_commit": "26ec000cee85df56310b8b11921311bb4c609240",
-    "git_ref": "origin/main",
-    "code_worktree_clean": true,
-    "generated_changes_present": true,
-    "generated_by": "scripts/run_daily_operation.py"
-  },
+  "model_version": "dailyengine-v1.0",
+  "dbb2_artifact_id": null,
+  "runtime_provenance": null,
   "provider": "DraftKings",
   "slate_name": null,
-  "free_preview": [
-    {
-      "player": "Jalen Williams",
-      "team": "OKC",
-      "salary": 3000,
-      "decision": "PLAY",
-      "reason": "Strong projected fantasy points per $1,000."
-    },
-    {
-      "player": "Moses Moody",
-      "team": "GSW",
-      "salary": 3000,
-      "decision": "PLAY",
-      "reason": "Strong projected fantasy points per $1,000."
-    },
-    {
-      "player": "Kristaps Porzingis",
-      "team": "GSW",
-      "salary": 3000,
-      "decision": "PLAY",
-      "reason": "Strong projected fantasy points per $1,000."
-    },
-    {
-      "player": "Chet Holmgren",
-      "team": "OKC",
-      "salary": 5900,
-      "decision": "PLAY",
-      "reason": "Strong projected fantasy points per $1,000."
-    },
-    {
-      "player": "Cason Wallace",
-      "team": "OKC",
-      "salary": 3000,
-      "decision": "PLAY",
-      "reason": "Strong projected fantasy points per $1,000."
-    }
-  ],
+  "free_preview": [],
+  "freshness": {
+    "eligible": false,
+    "reason": "stale_or_wrong_dated_slate",
+    "evaluated_at": "2026-12-25T09:43:35.627308-05:00"
+  },
   "limitations": [
     "DFSRase is decision support and lineup construction, not a profit guarantee.",
     "Ownership, contest field size, payouts, and winning lineups are not included."
