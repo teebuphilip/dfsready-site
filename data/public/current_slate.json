@@ -1,17 +1,17 @@
 {
   "contract": "dfsrase-public-slate-v1",
-  "generated_at": "2026-12-23T23:30:25.368028+00:00",
-  "run_date": "2026-12-23",
-  "window": "final",
+  "generated_at": "2026-12-25T09:05:06.327517+00:00",
+  "run_date": "2026-12-25",
+  "window": "early",
   "version": 1,
-  "as_of_timestamp": "2026-12-23T23:30:25.357014+00:00",
+  "as_of_timestamp": "2026-12-25T09:05:06.319441+00:00",
   "previous_night": null,
   "status": "ready",
   "model_version": "dailyengine-v3-historical-context-depth-chart",
-  "dbb2_artifact_id": "2026-12-23-dailyengine-v3-historical-context-depth-chart",
+  "dbb2_artifact_id": "2026-12-25-dailyengine-v3-historical-context-depth-chart",
   "runtime_provenance": {
     "repository": "DFSRase",
-    "git_commit": "e047c6f7f04d7d048bde2073979e00313adb10dd",
+    "git_commit": "26ec000cee85df56310b8b11921311bb4c609240",
     "git_ref": "origin/main",
     "code_worktree_clean": true,
     "generated_changes_present": true,
@@ -28,29 +28,29 @@
       "reason": "Strong projected fantasy points per $1,000."
     },
     {
-      "player": "Ajay Mitchell",
+      "player": "Moses Moody",
+      "team": "GSW",
+      "salary": 3000,
+      "decision": "PLAY",
+      "reason": "Strong projected fantasy points per $1,000."
+    },
+    {
+      "player": "Kristaps Porzingis",
+      "team": "GSW",
+      "salary": 3000,
+      "decision": "PLAY",
+      "reason": "Strong projected fantasy points per $1,000."
+    },
+    {
+      "player": "Chet Holmgren",
       "team": "OKC",
-      "salary": 3000,
+      "salary": 5900,
       "decision": "PLAY",
       "reason": "Strong projected fantasy points per $1,000."
     },
     {
-      "player": "Shaedon Sharpe",
-      "team": "POR",
-      "salary": 3000,
-      "decision": "PLAY",
-      "reason": "Strong projected fantasy points per $1,000."
-    },
-    {
-      "player": "Jamir Watkins",
-      "team": "WAS",
-      "salary": 3000,
-      "decision": "PLAY",
-      "reason": "Strong projected fantasy points per $1,000."
-    },
-    {
-      "player": "Goga Bitadze",
-      "team": "ORL",
+      "player": "Cason Wallace",
+      "team": "OKC",
       "salary": 3000,
       "decision": "PLAY",
       "reason": "Strong projected fantasy points per $1,000."
