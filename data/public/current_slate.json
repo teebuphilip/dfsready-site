@@ -1,50 +1,17 @@
 {
   "contract": "dfsrase-public-slate-v1",
-  "generated_at": "2026-12-26T09:05:05.152395+00:00",
+  "generated_at": "2026-12-26T21:00:12.720234+00:00",
   "run_date": "2026-12-26",
-  "window": "early",
+  "window": "afternoon",
   "version": 1,
-  "as_of_timestamp": "2026-12-26T09:05:05.147395+00:00",
-  "previous_night": {
-    "contract": "dfsrase-public-results-v1",
-    "slate_date": "2026-12-25",
-    "graded_window": "final",
-    "graded_at": "2026-12-26T09:05:02.291175+00:00",
-    "coverage": {
-      "board_rows": 53,
-      "completed_teams": 10
-    },
-    "summary": {
-      "mae": 11.2,
-      "mean_error_actual_minus_projection": -4.985,
-      "best_actual_player": "Nikola Jokic",
-      "best_actual_fantasy_points": 71.8
-    },
-    "featured_result": {
-      "player": "Nikola Jokic",
-      "team": "DEN",
-      "projection": 49.327,
-      "actual_fantasy_points": 71.8,
-      "error": 22.473,
-      "played": true,
-      "decision": "CONSIDER",
-      "salary": 10900,
-      "roster_slots": [
-        "C"
-      ],
-      "player_status": "unknown"
-    },
-    "limitations": [
-      "Results are graded against the research scoring profile; this is not contest ROI.",
-      "Players absent from a completed team game are treated as zero fantasy points."
-    ]
-  },
+  "as_of_timestamp": "2026-12-26T21:00:12.709054+00:00",
+  "previous_night": null,
   "status": "ready",
   "model_version": "dailyengine-v3-historical-context-depth-chart",
   "dbb2_artifact_id": "2026-12-26-dailyengine-v3-historical-context-depth-chart",
   "runtime_provenance": {
     "repository": "DFSRase",
-    "git_commit": "9bca5f2a71ba6c2d472d0350f40a6328ecd6992c",
+    "git_commit": "ed9b0da25f986a460d08b0dd816dc65e19808590",
     "git_ref": "origin/main",
     "code_worktree_clean": true,
     "generated_changes_present": true,
@@ -92,7 +59,7 @@
   "freshness": {
     "eligible": true,
     "reason": null,
-    "evaluated_at": "2026-12-26T04:05:05.152358-05:00"
+    "evaluated_at": "2026-12-26T16:00:12.720184-05:00"
   },
   "limitations": [
     "DFSRase is decision support and lineup construction, not a profit guarantee.",
