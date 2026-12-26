@@ -4,6 +4,19 @@
   "download": "final-board-history.csv",
   "dates": [
     {
+      "slate_date": "2026-12-25",
+      "status": "graded",
+      "version": 1,
+      "summary": {
+        "mae": 11.2,
+        "mean_error_actual_minus_projection": -4.985,
+        "best_actual_player": "Nikola Jokic",
+        "best_actual_fantasy_points": 71.8
+      },
+      "player_count": 53,
+      "path": "2026-12-25.json"
+    },
+    {
       "slate_date": "2026-12-23",
       "status": "graded",
       "version": 1,
@@ -119,19 +132,6 @@
       },
       "player_count": 54,
       "path": "2026-12-15.json"
-    },
-    {
-      "slate_date": "2026-12-14",
-      "status": "graded",
-      "version": 1,
-      "summary": {
-        "mae": 9.805,
-        "mean_error_actual_minus_projection": -3.532,
-        "best_actual_player": "Cooper Flagg",
-        "best_actual_fantasy_points": 68.9
-      },
-      "player_count": 226,
-      "path": "2026-12-14.json"
     }
   ],
   "limitations": [
