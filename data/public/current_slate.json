@@ -1,17 +1,17 @@
 {
   "contract": "dfsrase-public-slate-v1",
-  "generated_at": "2026-12-28T21:00:10.320436+00:00",
+  "generated_at": "2026-12-28T23:30:11.540174+00:00",
   "run_date": "2026-12-28",
-  "window": "afternoon",
+  "window": "final",
   "version": 1,
-  "as_of_timestamp": "2026-12-28T21:00:10.315972+00:00",
+  "as_of_timestamp": "2026-12-28T23:30:11.533997+00:00",
   "previous_night": null,
   "status": "ready",
   "model_version": "dailyengine-v3-historical-context-depth-chart",
   "dbb2_artifact_id": "2026-12-28-dailyengine-v3-historical-context-depth-chart",
   "runtime_provenance": {
     "repository": "DFSRase",
-    "git_commit": "ba60aae215aaa1722293e944e7b2dd82e2094b14",
+    "git_commit": "d3488da072b3a4af85feea93e021d0ff0a422401",
     "git_ref": "origin/main",
     "code_worktree_clean": true,
     "generated_changes_present": true,
@@ -59,7 +59,7 @@
   "freshness": {
     "eligible": true,
     "reason": null,
-    "evaluated_at": "2026-12-28T16:00:10.320395-05:00"
+    "evaluated_at": "2026-12-28T18:30:11.540127-05:00"
   },
   "limitations": [
     "DFSRase is decision support and lineup construction, not a profit guarantee.",
