@@ -4,6 +4,19 @@
   "download": "final-board-history.csv",
   "dates": [
     {
+      "slate_date": "2026-12-27",
+      "status": "graded",
+      "version": 1,
+      "summary": {
+        "mae": 11.261,
+        "mean_error_actual_minus_projection": -4.459,
+        "best_actual_player": "Tyrese Maxey",
+        "best_actual_fantasy_points": 69.0
+      },
+      "player_count": 169,
+      "path": "2026-12-27.json"
+    },
+    {
       "slate_date": "2026-12-26",
       "status": "graded",
       "version": 1,
@@ -119,19 +132,6 @@
       },
       "player_count": 86,
       "path": "2026-12-17.json"
-    },
-    {
-      "slate_date": "2026-12-16",
-      "status": "graded",
-      "version": 1,
-      "summary": {
-        "mae": 9.399,
-        "mean_error_actual_minus_projection": -4.052,
-        "best_actual_player": "Cooper Flagg",
-        "best_actual_fantasy_points": 77.9
-      },
-      "player_count": 331,
-      "path": "2026-12-16.json"
     }
   ],
   "limitations": [
