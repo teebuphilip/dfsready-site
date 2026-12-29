@@ -1,17 +1,51 @@
 {
   "contract": "dfsrase-public-slate-v1",
-  "generated_at": "2026-12-28T23:30:11.540174+00:00",
-  "run_date": "2026-12-28",
-  "window": "final",
+  "generated_at": "2026-12-29T09:05:06.425978+00:00",
+  "run_date": "2026-12-29",
+  "window": "early",
   "version": 1,
-  "as_of_timestamp": "2026-12-28T23:30:11.533997+00:00",
-  "previous_night": null,
+  "as_of_timestamp": "2026-12-29T09:05:06.417132+00:00",
+  "previous_night": {
+    "contract": "dfsrase-public-results-v1",
+    "slate_date": "2026-12-28",
+    "graded_window": "final",
+    "graded_at": "2026-12-29T09:05:01.320947+00:00",
+    "coverage": {
+      "board_rows": 107,
+      "completed_teams": 8
+    },
+    "summary": {
+      "mae": 9.702,
+      "mean_error_actual_minus_projection": -3.776,
+      "best_actual_player": "Paul George",
+      "best_actual_fantasy_points": 56.6
+    },
+    "featured_result": {
+      "player": "Paul George",
+      "team": "BOS",
+      "projection": 28.87,
+      "actual_fantasy_points": 56.6,
+      "error": 27.73,
+      "played": true,
+      "decision": "CONSIDER",
+      "salary": 7200,
+      "roster_slots": [
+        "PF",
+        "SF"
+      ],
+      "player_status": "unknown"
+    },
+    "limitations": [
+      "Results are graded against the research scoring profile; this is not contest ROI.",
+      "Players absent from a completed team game are treated as zero fantasy points."
+    ]
+  },
   "status": "ready",
   "model_version": "dailyengine-v3-historical-context-depth-chart",
-  "dbb2_artifact_id": "2026-12-28-dailyengine-v3-historical-context-depth-chart",
+  "dbb2_artifact_id": "2026-12-29-dailyengine-v3-historical-context-depth-chart",
   "runtime_provenance": {
     "repository": "DFSRase",
-    "git_commit": "d3488da072b3a4af85feea93e021d0ff0a422401",
+    "git_commit": "71029e6e0ba0e565c560a2acf732db3f1f035487",
     "git_ref": "origin/main",
     "code_worktree_clean": true,
     "generated_changes_present": true,
@@ -21,37 +55,37 @@
   "slate_name": null,
   "free_preview": [
     {
-      "player": "Moses Moody",
-      "team": "GSW",
+      "player": "Jalen Williams",
+      "team": "OKC",
       "salary": 3000,
       "decision": "PLAY",
       "reason": "Strong projected fantasy points per $1,000."
     },
     {
-      "player": "Kristaps Porzingis",
-      "team": "GSW",
+      "player": "Ben Simmons",
+      "team": "SAC",
       "salary": 3000,
       "decision": "PLAY",
       "reason": "Strong projected fantasy points per $1,000."
     },
     {
-      "player": "Mark Williams",
-      "team": "PHX",
+      "player": "Ajay Mitchell",
+      "team": "OKC",
       "salary": 3000,
       "decision": "PLAY",
       "reason": "Strong projected fantasy points per $1,000."
     },
     {
-      "player": "Jamal Murray",
-      "team": "DEN",
-      "salary": 8400,
+      "player": "Shaedon Sharpe",
+      "team": "POR",
+      "salary": 3000,
       "decision": "PLAY",
       "reason": "Strong projected fantasy points per $1,000."
     },
     {
-      "player": "James Harden",
-      "team": "CLE",
-      "salary": 7500,
+      "player": "Goga Bitadze",
+      "team": "ORL",
+      "salary": 3000,
       "decision": "PLAY",
       "reason": "Strong projected fantasy points per $1,000."
     }
@@ -59,7 +93,7 @@
   "freshness": {
     "eligible": true,
     "reason": null,
-    "evaluated_at": "2026-12-28T18:30:11.540127-05:00"
+    "evaluated_at": "2026-12-29T04:05:06.425911-05:00"
   },
   "limitations": [
     "DFSRase is decision support and lineup construction, not a profit guarantee.",

@@ -4,6 +4,19 @@
   "download": "final-board-history.csv",
   "dates": [
     {
+      "slate_date": "2026-12-28",
+      "status": "graded",
+      "version": 1,
+      "summary": {
+        "mae": 9.702,
+        "mean_error_actual_minus_projection": -3.776,
+        "best_actual_player": "Paul George",
+        "best_actual_fantasy_points": 56.6
+      },
+      "player_count": 107,
+      "path": "2026-12-28.json"
+    },
+    {
       "slate_date": "2026-12-27",
       "status": "graded",
       "version": 1,
@@ -119,19 +132,6 @@
       },
       "player_count": 329,
       "path": "2026-12-18.json"
-    },
-    {
-      "slate_date": "2026-12-17",
-      "status": "graded",
-      "version": 1,
-      "summary": {
-        "mae": 9.82,
-        "mean_error_actual_minus_projection": -4.35,
-        "best_actual_player": "Nikola Jokic",
-        "best_actual_fantasy_points": 64.7
-      },
-      "player_count": 86,
-      "path": "2026-12-17.json"
     }
   ],
   "limitations": [
