@@ -1,7 +1,8 @@
 {
   "contract": "dfsrase-public-grading-v1",
-  "generated_at": "2026-12-29T09:05:01.464191+00:00",
+  "generated_at": "2026-12-30T09:05:01.994580+00:00",
   "graded_slate_dates": [
+    "2026-12-29",
     "2026-12-28",
     "2026-12-27",
     "2026-12-26",
@@ -10,23 +11,22 @@
     "2026-12-22",
     "2026-12-21",
     "2026-12-20",
-    "2026-12-19",
-    "2026-12-18"
+    "2026-12-19"
   ],
   "summary": {
     "graded_slates": 10,
-    "graded_player_rows": 1482,
-    "mae": 10.419,
-    "mean_error_actual_minus_projection": -4.076
+    "graded_player_rows": 1403,
+    "mae": 10.413,
+    "mean_error_actual_minus_projection": -4.305
   },
   "by_decision": {
     "CONSIDER": {
-      "player_rows": 1207,
-      "mae": 9.5
+      "player_rows": 1138,
+      "mae": 9.487
     },
     "PLAY": {
-      "player_rows": 275,
-      "mae": 14.45
+      "player_rows": 265,
+      "mae": 14.388
     }
   },
   "limitations": [
