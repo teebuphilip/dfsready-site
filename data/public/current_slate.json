@@ -1,17 +1,50 @@
 {
   "contract": "dfsrase-public-slate-v1",
-  "generated_at": "2026-12-30T23:30:11.711393+00:00",
-  "run_date": "2026-12-30",
-  "window": "final",
+  "generated_at": "2026-12-31T09:05:04.316656+00:00",
+  "run_date": "2026-12-31",
+  "window": "early",
   "version": 1,
-  "as_of_timestamp": "2026-12-30T23:30:11.705025+00:00",
-  "previous_night": null,
+  "as_of_timestamp": "2026-12-31T09:05:04.311311+00:00",
+  "previous_night": {
+    "contract": "dfsrase-public-results-v1",
+    "slate_date": "2026-12-30",
+    "graded_window": "final",
+    "graded_at": "2026-12-31T09:05:01.352248+00:00",
+    "coverage": {
+      "board_rows": 135,
+      "completed_teams": 12
+    },
+    "summary": {
+      "mae": 9.532,
+      "mean_error_actual_minus_projection": -3.734,
+      "best_actual_player": "Tyrese Maxey",
+      "best_actual_fantasy_points": 61.0
+    },
+    "featured_result": {
+      "player": "Tyrese Maxey",
+      "team": "PHI",
+      "projection": 41.191,
+      "actual_fantasy_points": 61.0,
+      "error": 19.809,
+      "played": true,
+      "decision": "CONSIDER",
+      "salary": 8400,
+      "roster_slots": [
+        "PG"
+      ],
+      "player_status": "unknown"
+    },
+    "limitations": [
+      "Results are graded against the research scoring profile; this is not contest ROI.",
+      "Players absent from a completed team game are treated as zero fantasy points."
+    ]
+  },
   "status": "ready",
   "model_version": "dailyengine-v3-historical-context-depth-chart",
-  "dbb2_artifact_id": "2026-12-30-dailyengine-v3-historical-context-depth-chart",
+  "dbb2_artifact_id": "2026-12-31-dailyengine-v3-historical-context-depth-chart",
   "runtime_provenance": {
     "repository": "DFSRase",
-    "git_commit": "246b79c49c05c397b825aa41e3040b29482af8f0",
+    "git_commit": "0192e0720655628479e5ea750417e3c2b3d631ad",
     "git_ref": "origin/main",
     "code_worktree_clean": true,
     "generated_changes_present": true,
@@ -21,37 +54,37 @@
   "slate_name": null,
   "free_preview": [
     {
-      "player": "Mark Williams",
-      "team": "PHX",
+      "player": "Goga Bitadze",
+      "team": "ORL",
       "salary": 3000,
       "decision": "PLAY",
       "reason": "Strong projected fantasy points per $1,000."
     },
     {
-      "player": "Jamir Watkins",
-      "team": "WAS",
+      "player": "Quenton Jackson",
+      "team": "IND",
       "salary": 3000,
       "decision": "PLAY",
       "reason": "Strong projected fantasy points per $1,000."
     },
     {
-      "player": "Justin Champagnie",
-      "team": "WAS",
+      "player": "Kyle Kuzma",
+      "team": "MIL",
+      "salary": 4900,
+      "decision": "PLAY",
+      "reason": "Strong projected fantasy points per $1,000."
+    },
+    {
+      "player": "Jordan Miller",
+      "team": "LAC",
       "salary": 3000,
       "decision": "PLAY",
       "reason": "Strong projected fantasy points per $1,000."
     },
     {
-      "player": "Kevin Huerter",
-      "team": "DET",
-      "salary": 4400,
-      "decision": "PLAY",
-      "reason": "Strong projected fantasy points per $1,000."
-    },
-    {
-      "player": "Ace Bailey",
-      "team": "UTA",
-      "salary": 5500,
+      "player": "Rudy Gobert",
+      "team": "MIN",
+      "salary": 6500,
       "decision": "PLAY",
       "reason": "Strong projected fantasy points per $1,000."
     }
@@ -59,7 +92,7 @@
   "freshness": {
     "eligible": true,
     "reason": null,
-    "evaluated_at": "2026-12-30T18:30:11.711347-05:00"
+    "evaluated_at": "2026-12-31T04:05:04.316609-05:00"
   },
   "limitations": [
     "DFSRase is decision support and lineup construction, not a profit guarantee.",
