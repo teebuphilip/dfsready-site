@@ -1,0 +1,2195 @@
+{
+  "contract": "dfsrase-public-final-board-history-v1",
+  "slate_date": "2027-01-01",
+  "window": "final",
+  "version": 1,
+  "as_of_timestamp": "2027-01-01T23:30:13.493324+00:00",
+  "status": "graded",
+  "summary": {
+    "mae": 11.855,
+    "mean_error_actual_minus_projection": -6.165,
+    "best_actual_player": "Collin Murray-Boyles",
+    "best_actual_fantasy_points": 64.0
+  },
+  "coverage": {
+    "board_rows": 140,
+    "completed_teams": 12
+  },
+  "players": [
+    {
+      "player": "Goga Bitadze",
+      "team": "ORL",
+      "opponent": "DET",
+      "salary": 3000,
+      "roster_slots": [
+        "C"
+      ],
+      "projection": 20.257,
+      "decision": "PLAY",
+      "reason": "Strong projected fantasy points per $1,000.",
+      "actual_fantasy_points": 0.0,
+      "error": -20.257,
+      "played": false
+    },
+    {
+      "player": "Kyle Kuzma",
+      "team": "MIL",
+      "opponent": "PHI",
+      "salary": 4800,
+      "roster_slots": [
+        "PF"
+      ],
+      "projection": 29.597,
+      "decision": "PLAY",
+      "reason": "Strong projected fantasy points per $1,000.",
+      "actual_fantasy_points": 0.0,
+      "error": -29.597,
+      "played": false
+    },
+    {
+      "player": "Cooper Flagg",
+      "team": "DAL",
+      "opponent": "HOU",
+      "salary": 12000,
+      "roster_slots": [
+        "PG",
+        "SF"
+      ],
+      "projection": 68.46,
+      "decision": "PLAY",
+      "reason": "Strong projected fantasy points per $1,000.",
+      "actual_fantasy_points": 0.0,
+      "error": -68.46,
+      "played": false
+    },
+    {
+      "player": "Jordan Miller",
+      "team": "LAC",
+      "opponent": "TOR",
+      "salary": 3000,
+      "roster_slots": [
+        "PG"
+      ],
+      "projection": 16.92,
+      "decision": "PLAY",
+      "reason": "Strong projected fantasy points per $1,000.",
+      "actual_fantasy_points": 0.0,
+      "error": -16.92,
+      "played": false
+    },
+    {
+      "player": "Kel'el Ware",
+      "team": "MIL",
+      "opponent": "PHI",
+      "salary": 7300,
+      "roster_slots": [
+        "C"
+      ],
+      "projection": 40.657,
+      "decision": "PLAY",
+      "reason": "Strong projected fantasy points per $1,000.",
+      "actual_fantasy_points": 37.7,
+      "error": -2.957,
+      "played": true
+    },
+    {
+      "player": "LeBron James",
+      "team": "PHI",
+      "opponent": "MIL",
+      "salary": 7700,
+      "roster_slots": [
+        "PF",
+        "SF"
+      ],
+      "projection": 42.395,
+      "decision": "PLAY",
+      "reason": "Strong projected fantasy points per $1,000.",
+      "actual_fantasy_points": 46.7,
+      "error": 4.305,
+      "played": true
+    },
+    {
+      "player": "Kevin Huerter",
+      "team": "DET",
+      "opponent": "ORL",
+      "salary": 4500,
+      "roster_slots": [
+        "SG"
+      ],
+      "projection": 24.651,
+      "decision": "PLAY",
+      "reason": "Strong projected fantasy points per $1,000.",
+      "actual_fantasy_points": 22.7,
+      "error": -1.951,
+      "played": true
+    },
+    {
+      "player": "Neemias Queta",
+      "team": "BOS",
+      "opponent": "UTA",
+      "salary": 5300,
+      "roster_slots": [
+        "C"
+      ],
+      "projection": 28.646,
+      "decision": "PLAY",
+      "reason": "Strong projected fantasy points per $1,000.",
+      "actual_fantasy_points": 20.5,
+      "error": -8.146,
+      "played": true
+    },
+    {
+      "player": "Jusuf Nurkic",
+      "team": "UTA",
+      "opponent": "BOS",
+      "salary": 5200,
+      "roster_slots": [
+        "C"
+      ],
+      "projection": 27.538,
+      "decision": "PLAY",
+      "reason": "Strong projected fantasy points per $1,000.",
+      "actual_fantasy_points": 0.0,
+      "error": -27.538,
+      "played": false
+    },
+    {
+      "player": "Payton Pritchard",
+      "team": "BOS",
+      "opponent": "UTA",
+      "salary": 5800,
+      "roster_slots": [
+        "PG",
+        "SG"
+      ],
+      "projection": 30.622,
+      "decision": "PLAY",
+      "reason": "Strong projected fantasy points per $1,000.",
+      "actual_fantasy_points": 26.8,
+      "error": -3.822,
+      "played": true
+    },
+    {
+      "player": "Myles Turner",
+      "team": "MIL",
+      "opponent": "PHI",
+      "salary": 4800,
+      "roster_slots": [
+        "C"
+      ],
+      "projection": 25.033,
+      "decision": "PLAY",
+      "reason": "Strong projected fantasy points per $1,000.",
+      "actual_fantasy_points": 0.0,
+      "error": -25.033,
+      "played": false
+    },
+    {
+      "player": "Mitchell Robinson",
+      "team": "BOS",
+      "opponent": "UTA",
+      "salary": 4100,
+      "roster_slots": [
+        "C"
+      ],
+      "projection": 21.154,
+      "decision": "PLAY",
+      "reason": "Strong projected fantasy points per $1,000.",
+      "actual_fantasy_points": 0.0,
+      "error": -21.154,
+      "played": false
+    },
+    {
+      "player": "Lauri Markkanen",
+      "team": "UTA",
+      "opponent": "BOS",
+      "salary": 7000,
+      "roster_slots": [
+        "PF",
+        "SF"
+      ],
+      "projection": 36.091,
+      "decision": "PLAY",
+      "reason": "Strong projected fantasy points per $1,000.",
+      "actual_fantasy_points": 20.4,
+      "error": -15.691,
+      "played": true
+    },
+    {
+      "player": "Isaiah Joe",
+      "team": "DET",
+      "opponent": "ORL",
+      "salary": 5700,
+      "roster_slots": [
+        "SF",
+        "SG"
+      ],
+      "projection": 29.317,
+      "decision": "PLAY",
+      "reason": "Strong projected fantasy points per $1,000.",
+      "actual_fantasy_points": 33.2,
+      "error": 3.883,
+      "played": true
+    },
+    {
+      "player": "Tyrese Maxey",
+      "team": "PHI",
+      "opponent": "MIL",
+      "salary": 8700,
+      "roster_slots": [
+        "PG"
+      ],
+      "projection": 44.665,
+      "decision": "PLAY",
+      "reason": "Strong projected fantasy points per $1,000.",
+      "actual_fantasy_points": 49.3,
+      "error": 4.635,
+      "played": true
+    },
+    {
+      "player": "Derrick White",
+      "team": "BOS",
+      "opponent": "UTA",
+      "salary": 6000,
+      "roster_slots": [
+        "PG"
+      ],
+      "projection": 30.727,
+      "decision": "PLAY",
+      "reason": "Strong projected fantasy points per $1,000.",
+      "actual_fantasy_points": 55.3,
+      "error": 24.573,
+      "played": true
+    },
+    {
+      "player": "Reed Sheppard",
+      "team": "HOU",
+      "opponent": "DAL",
+      "salary": 4400,
+      "roster_slots": [
+        "PG",
+        "SG"
+      ],
+      "projection": 22.51,
+      "decision": "PLAY",
+      "reason": "Strong projected fantasy points per $1,000.",
+      "actual_fantasy_points": 9.5,
+      "error": -13.01,
+      "played": true
+    },
+    {
+      "player": "Ace Bailey",
+      "team": "UTA",
+      "opponent": "BOS",
+      "salary": 5700,
+      "roster_slots": [
+        "SF"
+      ],
+      "projection": 29.106,
+      "decision": "PLAY",
+      "reason": "Strong projected fantasy points per $1,000.",
+      "actual_fantasy_points": 0.0,
+      "error": -29.106,
+      "played": false
+    },
+    {
+      "player": "Dominick Barlow",
+      "team": "PHI",
+      "opponent": "MIL",
+      "salary": 4100,
+      "roster_slots": [
+        "C",
+        "PF"
+      ],
+      "projection": 20.907,
+      "decision": "PLAY",
+      "reason": "Strong projected fantasy points per $1,000.",
+      "actual_fantasy_points": 13.0,
+      "error": -7.907,
+      "played": true
+    },
+    {
+      "player": "Anthony Black",
+      "team": "ORL",
+      "opponent": "DET",
+      "salary": 6300,
+      "roster_slots": [
+        "SF",
+        "SG"
+      ],
+      "projection": 31.984,
+      "decision": "PLAY",
+      "reason": "Strong projected fantasy points per $1,000.",
+      "actual_fantasy_points": 19.2,
+      "error": -12.784,
+      "played": true
+    },
+    {
+      "player": "Keyonte George",
+      "team": "UTA",
+      "opponent": "BOS",
+      "salary": 7800,
+      "roster_slots": [
+        "PG"
+      ],
+      "projection": 39.391,
+      "decision": "PLAY",
+      "reason": "Strong projected fantasy points per $1,000.",
+      "actual_fantasy_points": 25.1,
+      "error": -14.291,
+      "played": true
+    },
+    {
+      "player": "Franz Wagner",
+      "team": "ORL",
+      "opponent": "DET",
+      "salary": 8800,
+      "roster_slots": [
+        "PF",
+        "SF"
+      ],
+      "projection": 44.369,
+      "decision": "PLAY",
+      "reason": "Strong projected fantasy points per $1,000.",
+      "actual_fantasy_points": 0.0,
+      "error": -44.369,
+      "played": false
+    },
+    {
+      "player": "P.J. Washington",
+      "team": "DAL",
+      "opponent": "HOU",
+      "salary": 5700,
+      "roster_slots": [
+        "C",
+        "PF"
+      ],
+      "projection": 28.642,
+      "decision": "PLAY",
+      "reason": "Strong projected fantasy points per $1,000.",
+      "actual_fantasy_points": 0.0,
+      "error": -28.642,
+      "played": false
+    },
+    {
+      "player": "Paolo Banchero",
+      "team": "ORL",
+      "opponent": "DET",
+      "salary": 8600,
+      "roster_slots": [
+        "PF"
+      ],
+      "projection": 43.173,
+      "decision": "PLAY",
+      "reason": "Strong projected fantasy points per $1,000.",
+      "actual_fantasy_points": 0.0,
+      "error": -43.173,
+      "played": false
+    },
+    {
+      "player": "Jayson Tatum",
+      "team": "BOS",
+      "opponent": "UTA",
+      "salary": 10500,
+      "roster_slots": [
+        "PF",
+        "SF"
+      ],
+      "projection": 52.24,
+      "decision": "CONSIDER",
+      "reason": "Projection and salary remain in the viable pool.",
+      "actual_fantasy_points": 0.0,
+      "error": -52.24,
+      "played": false
+    },
+    {
+      "player": "Ryan Rollins",
+      "team": "MIL",
+      "opponent": "PHI",
+      "salary": 6600,
+      "roster_slots": [
+        "PG"
+      ],
+      "projection": 32.62,
+      "decision": "CONSIDER",
+      "reason": "Projection and salary remain in the viable pool.",
+      "actual_fantasy_points": 0.0,
+      "error": -32.62,
+      "played": false
+    },
+    {
+      "player": "Yanic Konan Niederhauser",
+      "team": "LAC",
+      "opponent": "TOR",
+      "salary": 3900,
+      "roster_slots": [
+        "C"
+      ],
+      "projection": 19.141,
+      "decision": "CONSIDER",
+      "reason": "Projection and salary remain in the viable pool.",
+      "actual_fantasy_points": 20.4,
+      "error": 1.259,
+      "played": true
+    },
+    {
+      "player": "Brook Lopez",
+      "team": "LAC",
+      "opponent": "TOR",
+      "salary": 5100,
+      "roster_slots": [
+        "C"
+      ],
+      "projection": 25.012,
+      "decision": "CONSIDER",
+      "reason": "Projection and salary remain in the viable pool.",
+      "actual_fantasy_points": 8.7,
+      "error": -16.312,
+      "played": true
+    },
+    {
+      "player": "Jaren Jackson Jr",
+      "team": "UTA",
+      "opponent": "BOS",
+      "salary": 5100,
+      "roster_slots": [
+        "C",
+        "PF"
+      ],
+      "projection": 25.003,
+      "decision": "CONSIDER",
+      "reason": "Projection and salary remain in the viable pool.",
+      "actual_fantasy_points": 20.2,
+      "error": -4.803,
+      "played": true
+    },
+    {
+      "player": "Jakob Poeltl",
+      "team": "TOR",
+      "opponent": "LAC",
+      "salary": 5900,
+      "roster_slots": [
+        "C"
+      ],
+      "projection": 28.903,
+      "decision": "CONSIDER",
+      "reason": "Projection and salary remain in the viable pool.",
+      "actual_fantasy_points": 0.0,
+      "error": -28.903,
+      "played": false
+    },
+    {
+      "player": "Joel Embiid",
+      "team": "PHI",
+      "opponent": "MIL",
+      "salary": 8300,
+      "roster_slots": [
+        "C"
+      ],
+      "projection": 40.655,
+      "decision": "CONSIDER",
+      "reason": "Projection and salary remain in the viable pool.",
+      "actual_fantasy_points": 37.1,
+      "error": -3.555,
+      "played": true
+    },
+    {
+      "player": "Collin Murray-Boyles",
+      "team": "TOR",
+      "opponent": "LAC",
+      "salary": 7400,
+      "roster_slots": [
+        "C",
+        "PF"
+      ],
+      "projection": 36.199,
+      "decision": "CONSIDER",
+      "reason": "Projection and salary remain in the viable pool.",
+      "actual_fantasy_points": 64.0,
+      "error": 27.801,
+      "played": true
+    },
+    {
+      "player": "Scottie Barnes",
+      "team": "TOR",
+      "opponent": "LAC",
+      "salary": 10000,
+      "roster_slots": [
+        "PF",
+        "SF"
+      ],
+      "projection": 48.613,
+      "decision": "CONSIDER",
+      "reason": "Projection and salary remain in the viable pool.",
+      "actual_fantasy_points": 0.0,
+      "error": -48.613,
+      "played": false
+    },
+    {
+      "player": "Alperen Sengun",
+      "team": "HOU",
+      "opponent": "DAL",
+      "salary": 10200,
+      "roster_slots": [
+        "C",
+        "PF"
+      ],
+      "projection": 49.058,
+      "decision": "CONSIDER",
+      "reason": "Projection and salary remain in the viable pool.",
+      "actual_fantasy_points": 36.9,
+      "error": -12.158,
+      "played": true
+    },
+    {
+      "player": "Duncan Robinson",
+      "team": "DET",
+      "opponent": "ORL",
+      "salary": 4700,
+      "roster_slots": [
+        "SF",
+        "SG"
+      ],
+      "projection": 22.429,
+      "decision": "CONSIDER",
+      "reason": "Projection and salary remain in the viable pool.",
+      "actual_fantasy_points": 19.3,
+      "error": -3.129,
+      "played": true
+    },
+    {
+      "player": "Paul Reed",
+      "team": "DET",
+      "opponent": "ORL",
+      "salary": 5400,
+      "roster_slots": [
+        "C"
+      ],
+      "projection": 25.747,
+      "decision": "CONSIDER",
+      "reason": "Projection and salary remain in the viable pool.",
+      "actual_fantasy_points": 7.7,
+      "error": -18.047,
+      "played": true
+    },
+    {
+      "player": "Immanuel Quickley",
+      "team": "TOR",
+      "opponent": "LAC",
+      "salary": 7900,
+      "roster_slots": [
+        "PG"
+      ],
+      "projection": 37.255,
+      "decision": "CONSIDER",
+      "reason": "Projection and salary remain in the viable pool.",
+      "actual_fantasy_points": 43.6,
+      "error": 6.345,
+      "played": true
+    },
+    {
+      "player": "Jalen Suggs",
+      "team": "ORL",
+      "opponent": "DET",
+      "salary": 7200,
+      "roster_slots": [
+        "PG"
+      ],
+      "projection": 33.896,
+      "decision": "CONSIDER",
+      "reason": "Projection and salary remain in the viable pool.",
+      "actual_fantasy_points": 25.8,
+      "error": -8.096,
+      "played": true
+    },
+    {
+      "player": "Daniss Jenkins",
+      "team": "DET",
+      "opponent": "ORL",
+      "salary": 5900,
+      "roster_slots": [
+        "PG",
+        "SG"
+      ],
+      "projection": 27.719,
+      "decision": "CONSIDER",
+      "reason": "Projection and salary remain in the viable pool.",
+      "actual_fantasy_points": 31.9,
+      "error": 4.181,
+      "played": true
+    },
+    {
+      "player": "Anfernee Simons",
+      "team": "PHI",
+      "opponent": "MIL",
+      "salary": 4000,
+      "roster_slots": [
+        "PG",
+        "SG"
+      ],
+      "projection": 18.71,
+      "decision": "CONSIDER",
+      "reason": "Projection and salary remain in the viable pool.",
+      "actual_fantasy_points": 6.0,
+      "error": -12.71,
+      "played": true
+    },
+    {
+      "player": "Jaime Jaquez Jr",
+      "team": "MIL",
+      "opponent": "PHI",
+      "salary": 5300,
+      "roster_slots": [
+        "SF"
+      ],
+      "projection": 24.777,
+      "decision": "CONSIDER",
+      "reason": "Projection and salary remain in the viable pool.",
+      "actual_fantasy_points": 0.0,
+      "error": -24.777,
+      "played": false
+    },
+    {
+      "player": "Santi Aldama",
+      "team": "DAL",
+      "opponent": "HOU",
+      "salary": 4700,
+      "roster_slots": [
+        "C",
+        "PF"
+      ],
+      "projection": 21.799,
+      "decision": "CONSIDER",
+      "reason": "Projection and salary remain in the viable pool.",
+      "actual_fantasy_points": 41.9,
+      "error": 20.101,
+      "played": true
+    },
+    {
+      "player": "Paul George",
+      "team": "BOS",
+      "opponent": "UTA",
+      "salary": 7300,
+      "roster_slots": [
+        "PF",
+        "SF"
+      ],
+      "projection": 33.846,
+      "decision": "CONSIDER",
+      "reason": "Projection and salary remain in the viable pool.",
+      "actual_fantasy_points": 51.6,
+      "error": 17.754,
+      "played": true
+    },
+    {
+      "player": "V.J. Edgecombe",
+      "team": "PHI",
+      "opponent": "MIL",
+      "salary": 6700,
+      "roster_slots": [
+        "PG",
+        "SG"
+      ],
+      "projection": 30.831,
+      "decision": "CONSIDER",
+      "reason": "Projection and salary remain in the viable pool.",
+      "actual_fantasy_points": 0.0,
+      "error": -30.831,
+      "played": false
+    },
+    {
+      "player": "Desmond Bane",
+      "team": "ORL",
+      "opponent": "DET",
+      "salary": 6800,
+      "roster_slots": [
+        "SF",
+        "SG"
+      ],
+      "projection": 31.04,
+      "decision": "CONSIDER",
+      "reason": "Projection and salary remain in the viable pool.",
+      "actual_fantasy_points": 32.9,
+      "error": 1.86,
+      "played": true
+    },
+    {
+      "player": "RJ Barrett",
+      "team": "TOR",
+      "opponent": "LAC",
+      "salary": 8500,
+      "roster_slots": [
+        "SF",
+        "SG"
+      ],
+      "projection": 38.757,
+      "decision": "CONSIDER",
+      "reason": "Projection and salary remain in the viable pool.",
+      "actual_fantasy_points": 38.5,
+      "error": -0.257,
+      "played": true
+    },
+    {
+      "player": "Amen Thompson",
+      "team": "HOU",
+      "opponent": "DAL",
+      "salary": 7600,
+      "roster_slots": [
+        "PG",
+        "SG"
+      ],
+      "projection": 34.365,
+      "decision": "CONSIDER",
+      "reason": "Projection and salary remain in the viable pool.",
+      "actual_fantasy_points": 42.1,
+      "error": 7.735,
+      "played": true
+    },
+    {
+      "player": "Tristan Da Silva",
+      "team": "ORL",
+      "opponent": "DET",
+      "salary": 5000,
+      "roster_slots": [
+        "PF",
+        "SF"
+      ],
+      "projection": 22.601,
+      "decision": "CONSIDER",
+      "reason": "Projection and salary remain in the viable pool.",
+      "actual_fantasy_points": 19.6,
+      "error": -3.001,
+      "played": true
+    },
+    {
+      "player": "Marcus Smart",
+      "team": "HOU",
+      "opponent": "DAL",
+      "salary": 4100,
+      "roster_slots": [
+        "PG",
+        "SG"
+      ],
+      "projection": 18.467,
+      "decision": "CONSIDER",
+      "reason": "Projection and salary remain in the viable pool.",
+      "actual_fantasy_points": 0.0,
+      "error": -18.467,
+      "played": false
+    },
+    {
+      "player": "Jabari Smith Jr",
+      "team": "HOU",
+      "opponent": "DAL",
+      "salary": 6400,
+      "roster_slots": [
+        "PF",
+        "SF"
+      ],
+      "projection": 28.672,
+      "decision": "CONSIDER",
+      "reason": "Projection and salary remain in the viable pool.",
+      "actual_fantasy_points": 31.8,
+      "error": 3.128,
+      "played": true
+    },
+    {
+      "player": "Jaylen Brown",
+      "team": "PHI",
+      "opponent": "MIL",
+      "salary": 8100,
+      "roster_slots": [
+        "SF",
+        "SG"
+      ],
+      "projection": 36.248,
+      "decision": "CONSIDER",
+      "reason": "Projection and salary remain in the viable pool.",
+      "actual_fantasy_points": 42.3,
+      "error": 6.052,
+      "played": true
+    },
+    {
+      "player": "Wendell Carter Jr",
+      "team": "ORL",
+      "opponent": "DET",
+      "salary": 5800,
+      "roster_slots": [
+        "C",
+        "PF"
+      ],
+      "projection": 25.692,
+      "decision": "CONSIDER",
+      "reason": "Projection and salary remain in the viable pool.",
+      "actual_fantasy_points": 37.7,
+      "error": 12.008,
+      "played": true
+    },
+    {
+      "player": "Caleb Martin",
+      "team": "DAL",
+      "opponent": "HOU",
+      "salary": 5000,
+      "roster_slots": [
+        "SG"
+      ],
+      "projection": 21.851,
+      "decision": "CONSIDER",
+      "reason": "Projection and salary remain in the viable pool.",
+      "actual_fantasy_points": 0.0,
+      "error": -21.851,
+      "played": true
+    },
+    {
+      "player": "Svi Mykhailiuk",
+      "team": "UTA",
+      "opponent": "BOS",
+      "salary": 4200,
+      "roster_slots": [
+        "SF",
+        "SG"
+      ],
+      "projection": 18.337,
+      "decision": "CONSIDER",
+      "reason": "Projection and salary remain in the viable pool.",
+      "actual_fantasy_points": 27.8,
+      "error": 9.463,
+      "played": true
+    },
+    {
+      "player": "Fred VanVleet",
+      "team": "HOU",
+      "opponent": "DAL",
+      "salary": 5700,
+      "roster_slots": [
+        "PG"
+      ],
+      "projection": 24.839,
+      "decision": "CONSIDER",
+      "reason": "Projection and salary remain in the viable pool.",
+      "actual_fantasy_points": 13.7,
+      "error": -11.139,
+      "played": true
+    },
+    {
+      "player": "Zaccharie Risacher",
+      "team": "DAL",
+      "opponent": "HOU",
+      "salary": 5100,
+      "roster_slots": [
+        "SF",
+        "SG"
+      ],
+      "projection": 22.125,
+      "decision": "CONSIDER",
+      "reason": "Projection and salary remain in the viable pool.",
+      "actual_fantasy_points": 32.4,
+      "error": 10.275,
+      "played": true
+    },
+    {
+      "player": "Jamal Shead",
+      "team": "TOR",
+      "opponent": "LAC",
+      "salary": 5000,
+      "roster_slots": [
+        "PG",
+        "SG"
+      ],
+      "projection": 21.422,
+      "decision": "CONSIDER",
+      "reason": "Projection and salary remain in the viable pool.",
+      "actual_fantasy_points": 20.9,
+      "error": -0.522,
+      "played": true
+    },
+    {
+      "player": "Ariel Hukporti",
+      "team": "PHI",
+      "opponent": "MIL",
+      "salary": 3000,
+      "roster_slots": [
+        "C"
+      ],
+      "projection": 12.798,
+      "decision": "CONSIDER",
+      "reason": "Projection and salary remain in the viable pool.",
+      "actual_fantasy_points": 0.0,
+      "error": -12.798,
+      "played": false
+    },
+    {
+      "player": "Kevin Durant",
+      "team": "HOU",
+      "opponent": "DAL",
+      "salary": 8200,
+      "roster_slots": [
+        "SF"
+      ],
+      "projection": 34.648,
+      "decision": "CONSIDER",
+      "reason": "Projection and salary remain in the viable pool.",
+      "actual_fantasy_points": 34.8,
+      "error": 0.152,
+      "played": true
+    },
+    {
+      "player": "Nikola Vucevic",
+      "team": "ORL",
+      "opponent": "DET",
+      "salary": 5500,
+      "roster_slots": [
+        "C",
+        "PF"
+      ],
+      "projection": 23.178,
+      "decision": "CONSIDER",
+      "reason": "Projection and salary remain in the viable pool.",
+      "actual_fantasy_points": 28.2,
+      "error": 5.022,
+      "played": true
+    },
+    {
+      "player": "Ausar Thompson",
+      "team": "DET",
+      "opponent": "ORL",
+      "salary": 7500,
+      "roster_slots": [
+        "PF",
+        "SF"
+      ],
+      "projection": 31.351,
+      "decision": "CONSIDER",
+      "reason": "Projection and salary remain in the viable pool.",
+      "actual_fantasy_points": 41.0,
+      "error": 9.649,
+      "played": true
+    },
+    {
+      "player": "Naji Marshall",
+      "team": "DAL",
+      "opponent": "HOU",
+      "salary": 4500,
+      "roster_slots": [
+        "PF",
+        "SF"
+      ],
+      "projection": 18.771,
+      "decision": "CONSIDER",
+      "reason": "Projection and salary remain in the viable pool.",
+      "actual_fantasy_points": 20.6,
+      "error": 1.829,
+      "played": true
+    },
+    {
+      "player": "Gradey Dick",
+      "team": "LAC",
+      "opponent": "TOR",
+      "salary": 3600,
+      "roster_slots": [
+        "PF",
+        "SF"
+      ],
+      "projection": 14.844,
+      "decision": "CONSIDER",
+      "reason": "Projection and salary remain in the viable pool.",
+      "actual_fantasy_points": 22.9,
+      "error": 8.056,
+      "played": true
+    },
+    {
+      "player": "Ousmane Dieng",
+      "team": "MIL",
+      "opponent": "PHI",
+      "salary": 4300,
+      "roster_slots": [
+        "PF",
+        "SF"
+      ],
+      "projection": 17.573,
+      "decision": "CONSIDER",
+      "reason": "Projection and salary remain in the viable pool.",
+      "actual_fantasy_points": 19.3,
+      "error": 1.727,
+      "played": true
+    },
+    {
+      "player": "Baylor Scheierman",
+      "team": "BOS",
+      "opponent": "UTA",
+      "salary": 4400,
+      "roster_slots": [
+        "SF",
+        "SG"
+      ],
+      "projection": 17.967,
+      "decision": "CONSIDER",
+      "reason": "Projection and salary remain in the viable pool.",
+      "actual_fantasy_points": 14.5,
+      "error": -3.467,
+      "played": true
+    },
+    {
+      "player": "Kyrie Irving",
+      "team": "DAL",
+      "opponent": "HOU",
+      "salary": 7500,
+      "roster_slots": [
+        "PG"
+      ],
+      "projection": 30.456,
+      "decision": "CONSIDER",
+      "reason": "Projection and salary remain in the viable pool.",
+      "actual_fantasy_points": 0.0,
+      "error": -30.456,
+      "played": false
+    },
+    {
+      "player": "Daniel Gafford",
+      "team": "DAL",
+      "opponent": "HOU",
+      "salary": 6500,
+      "roster_slots": [
+        "C"
+      ],
+      "projection": 26.229,
+      "decision": "CONSIDER",
+      "reason": "Projection and salary remain in the viable pool.",
+      "actual_fantasy_points": 0.0,
+      "error": -26.229,
+      "played": true
+    },
+    {
+      "player": "Tyler Herro",
+      "team": "MIL",
+      "opponent": "PHI",
+      "salary": 7100,
+      "roster_slots": [
+        "SG"
+      ],
+      "projection": 28.456,
+      "decision": "CONSIDER",
+      "reason": "Projection and salary remain in the viable pool.",
+      "actual_fantasy_points": 41.3,
+      "error": 12.844,
+      "played": true
+    },
+    {
+      "player": "Ja'Kobe Walter",
+      "team": "TOR",
+      "opponent": "LAC",
+      "salary": 4900,
+      "roster_slots": [
+        "PG",
+        "SG"
+      ],
+      "projection": 19.492,
+      "decision": "CONSIDER",
+      "reason": "Projection and salary remain in the viable pool.",
+      "actual_fantasy_points": 22.8,
+      "error": 3.308,
+      "played": true
+    },
+    {
+      "player": "Darius Garland",
+      "team": "LAC",
+      "opponent": "TOR",
+      "salary": 6900,
+      "roster_slots": [
+        "PG"
+      ],
+      "projection": 27.436,
+      "decision": "CONSIDER",
+      "reason": "Projection and salary remain in the viable pool.",
+      "actual_fantasy_points": 0.0,
+      "error": -27.436,
+      "played": false
+    },
+    {
+      "player": "Dean Wade",
+      "team": "PHI",
+      "opponent": "MIL",
+      "salary": 3800,
+      "roster_slots": [
+        "PF",
+        "SF"
+      ],
+      "projection": 14.893,
+      "decision": "CONSIDER",
+      "reason": "Projection and salary remain in the viable pool.",
+      "actual_fantasy_points": 5.1,
+      "error": -9.793,
+      "played": true
+    },
+    {
+      "player": "Sam Hauser",
+      "team": "BOS",
+      "opponent": "UTA",
+      "salary": 3400,
+      "roster_slots": [
+        "PF",
+        "SF"
+      ],
+      "projection": 13.289,
+      "decision": "CONSIDER",
+      "reason": "Projection and salary remain in the viable pool.",
+      "actual_fantasy_points": 5.7,
+      "error": -7.589,
+      "played": true
+    },
+    {
+      "player": "Jamal Cain",
+      "team": "ORL",
+      "opponent": "DET",
+      "salary": 3300,
+      "roster_slots": [
+        "PF",
+        "SF"
+      ],
+      "projection": 12.747,
+      "decision": "CONSIDER",
+      "reason": "Projection and salary remain in the viable pool.",
+      "actual_fantasy_points": 6.7,
+      "error": -6.047,
+      "played": true
+    },
+    {
+      "player": "Adem Bona",
+      "team": "PHI",
+      "opponent": "MIL",
+      "salary": 3900,
+      "roster_slots": [
+        "C",
+        "PF"
+      ],
+      "projection": 15.028,
+      "decision": "CONSIDER",
+      "reason": "Projection and salary remain in the viable pool.",
+      "actual_fantasy_points": 6.3,
+      "error": -8.728,
+      "played": true
+    },
+    {
+      "player": "Josh Green",
+      "team": "UTA",
+      "opponent": "BOS",
+      "salary": 3000,
+      "roster_slots": [
+        "SF",
+        "SG"
+      ],
+      "projection": 11.552,
+      "decision": "CONSIDER",
+      "reason": "Projection and salary remain in the viable pool.",
+      "actual_fantasy_points": 0.0,
+      "error": -11.552,
+      "played": false
+    },
+    {
+      "player": "Kasparas Jakucionis",
+      "team": "MIL",
+      "opponent": "PHI",
+      "salary": 4200,
+      "roster_slots": [
+        "PG",
+        "SG"
+      ],
+      "projection": 16.137,
+      "decision": "CONSIDER",
+      "reason": "Projection and salary remain in the viable pool.",
+      "actual_fantasy_points": 15.6,
+      "error": -0.537,
+      "played": true
+    },
+    {
+      "player": "Jordan Walsh",
+      "team": "BOS",
+      "opponent": "UTA",
+      "salary": 3300,
+      "roster_slots": [
+        "SG"
+      ],
+      "projection": 12.631,
+      "decision": "CONSIDER",
+      "reason": "Projection and salary remain in the viable pool.",
+      "actual_fantasy_points": 15.6,
+      "error": 2.969,
+      "played": true
+    },
+    {
+      "player": "John Collins",
+      "team": "DET",
+      "opponent": "ORL",
+      "salary": 5200,
+      "roster_slots": [
+        "C",
+        "PF"
+      ],
+      "projection": 19.888,
+      "decision": "CONSIDER",
+      "reason": "Projection and salary remain in the viable pool.",
+      "actual_fantasy_points": 0.0,
+      "error": -19.888,
+      "played": false
+    },
+    {
+      "player": "A.J. Green",
+      "team": "MIL",
+      "opponent": "PHI",
+      "salary": 4300,
+      "roster_slots": [
+        "SF",
+        "SG"
+      ],
+      "projection": 16.238,
+      "decision": "CONSIDER",
+      "reason": "Projection and salary remain in the viable pool.",
+      "actual_fantasy_points": 23.4,
+      "error": 7.162,
+      "played": true
+    },
+    {
+      "player": "Max Strus",
+      "team": "LAC",
+      "opponent": "TOR",
+      "salary": 5600,
+      "roster_slots": [
+        "SF"
+      ],
+      "projection": 21.126,
+      "decision": "CONSIDER",
+      "reason": "Projection and salary remain in the viable pool.",
+      "actual_fantasy_points": 23.4,
+      "error": 2.274,
+      "played": true
+    },
+    {
+      "player": "Max Christie",
+      "team": "DAL",
+      "opponent": "HOU",
+      "salary": 3800,
+      "roster_slots": [
+        "SF",
+        "SG"
+      ],
+      "projection": 14.31,
+      "decision": "CONSIDER",
+      "reason": "Projection and salary remain in the viable pool.",
+      "actual_fantasy_points": 7.4,
+      "error": -6.91,
+      "played": true
+    },
+    {
+      "player": "Jaxson Hayes",
+      "team": "UTA",
+      "opponent": "BOS",
+      "salary": 4600,
+      "roster_slots": [
+        "C"
+      ],
+      "projection": 17.253,
+      "decision": "CONSIDER",
+      "reason": "Projection and salary remain in the viable pool.",
+      "actual_fantasy_points": 0.0,
+      "error": -17.253,
+      "played": false
+    },
+    {
+      "player": "Jalen Pickett",
+      "team": "LAC",
+      "opponent": "TOR",
+      "salary": 3700,
+      "roster_slots": [
+        "PG"
+      ],
+      "projection": 13.861,
+      "decision": "CONSIDER",
+      "reason": "Projection and salary remain in the viable pool.",
+      "actual_fantasy_points": 11.0,
+      "error": -2.861,
+      "played": true
+    },
+    {
+      "player": "Kawhi Leonard",
+      "team": "TOR",
+      "opponent": "LAC",
+      "salary": 8000,
+      "roster_slots": [
+        "SF"
+      ],
+      "projection": 29.9,
+      "decision": "CONSIDER",
+      "reason": "Projection and salary remain in the viable pool.",
+      "actual_fantasy_points": 0.0,
+      "error": -29.9,
+      "played": false
+    },
+    {
+      "player": "Brandon Ingram",
+      "team": "LAC",
+      "opponent": "TOR",
+      "salary": 7200,
+      "roster_slots": [
+        "SF",
+        "SG"
+      ],
+      "projection": 26.026,
+      "decision": "CONSIDER",
+      "reason": "Projection and salary remain in the viable pool.",
+      "actual_fantasy_points": 13.4,
+      "error": -12.626,
+      "played": true
+    },
+    {
+      "player": "Josh Okogie",
+      "team": "UTA",
+      "opponent": "BOS",
+      "salary": 3200,
+      "roster_slots": [
+        "PF",
+        "SF"
+      ],
+      "projection": 11.508,
+      "decision": "CONSIDER",
+      "reason": "Projection and salary remain in the viable pool.",
+      "actual_fantasy_points": 23.3,
+      "error": 11.792,
+      "played": true
+    },
+    {
+      "player": "Brice Sensabaugh",
+      "team": "UTA",
+      "opponent": "BOS",
+      "salary": 4900,
+      "roster_slots": [
+        "PF"
+      ],
+      "projection": 17.01,
+      "decision": "CONSIDER",
+      "reason": "Projection and salary remain in the viable pool.",
+      "actual_fantasy_points": 23.7,
+      "error": 6.69,
+      "played": true
+    },
+    {
+      "player": "Isaiah Jackson",
+      "team": "LAC",
+      "opponent": "TOR",
+      "salary": 3800,
+      "roster_slots": [
+        "C"
+      ],
+      "projection": 13.081,
+      "decision": "CONSIDER",
+      "reason": "Projection and salary remain in the viable pool.",
+      "actual_fantasy_points": 16.3,
+      "error": 3.219,
+      "played": true
+    },
+    {
+      "player": "Dereck Lively II",
+      "team": "DAL",
+      "opponent": "HOU",
+      "salary": 4200,
+      "roster_slots": [
+        "C"
+      ],
+      "projection": 14.32,
+      "decision": "CONSIDER",
+      "reason": "Projection and salary remain in the viable pool.",
+      "actual_fantasy_points": 0.0,
+      "error": -14.32,
+      "played": false
+    },
+    {
+      "player": "Kentavious Caldwell-Pope",
+      "team": "PHI",
+      "opponent": "MIL",
+      "salary": 3700,
+      "roster_slots": [
+        "SF",
+        "SG"
+      ],
+      "projection": 12.31,
+      "decision": "CONSIDER",
+      "reason": "Projection and salary remain in the viable pool.",
+      "actual_fantasy_points": 0.0,
+      "error": -12.31,
+      "played": false
+    },
+    {
+      "player": "Pete Nance",
+      "team": "MIL",
+      "opponent": "PHI",
+      "salary": 3700,
+      "roster_slots": [
+        "C",
+        "PF"
+      ],
+      "projection": 12.096,
+      "decision": "CONSIDER",
+      "reason": "Projection and salary remain in the viable pool.",
+      "actual_fantasy_points": 3.2,
+      "error": -8.896,
+      "played": true
+    },
+    {
+      "player": "Tolu Smith",
+      "team": "DET",
+      "opponent": "ORL",
+      "salary": 3200,
+      "roster_slots": [
+        "C"
+      ],
+      "projection": 10.318,
+      "decision": "CONSIDER",
+      "reason": "Projection and salary remain in the viable pool.",
+      "actual_fantasy_points": 17.6,
+      "error": 7.282,
+      "played": true
+    },
+    {
+      "player": "Javonte Green",
+      "team": "DET",
+      "opponent": "ORL",
+      "salary": 3200,
+      "roster_slots": [
+        "PF",
+        "SF"
+      ],
+      "projection": 10.158,
+      "decision": "CONSIDER",
+      "reason": "Projection and salary remain in the viable pool.",
+      "actual_fantasy_points": 5.4,
+      "error": -4.758,
+      "played": true
+    },
+    {
+      "player": "Julian Phillips",
+      "team": "HOU",
+      "opponent": "DAL",
+      "salary": 3000,
+      "roster_slots": [
+        "PF",
+        "SF"
+      ],
+      "projection": 9.353,
+      "decision": "CONSIDER",
+      "reason": "Projection and salary remain in the viable pool.",
+      "actual_fantasy_points": 0.0,
+      "error": -9.353,
+      "played": false
+    },
+    {
+      "player": "Tari Eason",
+      "team": "HOU",
+      "opponent": "DAL",
+      "salary": 5400,
+      "roster_slots": [
+        "PF",
+        "SF"
+      ],
+      "projection": 16.794,
+      "decision": "CONSIDER",
+      "reason": "Projection and salary remain in the viable pool.",
+      "actual_fantasy_points": 25.2,
+      "error": 8.406,
+      "played": true
+    },
+    {
+      "player": "Trayce Jackson-Davis",
+      "team": "TOR",
+      "opponent": "LAC",
+      "salary": 3000,
+      "roster_slots": [
+        "C"
+      ],
+      "projection": 9.217,
+      "decision": "CONSIDER",
+      "reason": "Projection and salary remain in the viable pool.",
+      "actual_fantasy_points": 0.0,
+      "error": -9.217,
+      "played": false
+    },
+    {
+      "player": "Cade Cunningham",
+      "team": "DET",
+      "opponent": "ORL",
+      "salary": 9500,
+      "roster_slots": [
+        "PG"
+      ],
+      "projection": 29.097,
+      "decision": "CONSIDER",
+      "reason": "Projection and salary remain in the viable pool.",
+      "actual_fantasy_points": 0.0,
+      "error": -29.097,
+      "played": false
+    },
+    {
+      "player": "Kobe Sanders",
+      "team": "LAC",
+      "opponent": "TOR",
+      "salary": 4900,
+      "roster_slots": [
+        "SF",
+        "SG"
+      ],
+      "projection": 14.801,
+      "decision": "CONSIDER",
+      "reason": "Projection and salary remain in the viable pool.",
+      "actual_fantasy_points": 11.3,
+      "error": -3.501,
+      "played": true
+    },
+    {
+      "player": "Bradley Beal",
+      "team": "LAC",
+      "opponent": "TOR",
+      "salary": 3600,
+      "roster_slots": [
+        "PG"
+      ],
+      "projection": 10.845,
+      "decision": "CONSIDER",
+      "reason": "Projection and salary remain in the viable pool.",
+      "actual_fantasy_points": 0.0,
+      "error": -10.845,
+      "played": false
+    },
+    {
+      "player": "Luka Garza",
+      "team": "BOS",
+      "opponent": "UTA",
+      "salary": 3200,
+      "roster_slots": [
+        "C"
+      ],
+      "projection": 9.477,
+      "decision": "CONSIDER",
+      "reason": "Projection and salary remain in the viable pool.",
+      "actual_fantasy_points": 18.8,
+      "error": 9.323,
+      "played": true
+    },
+    {
+      "player": "Jase Richardson",
+      "team": "ORL",
+      "opponent": "DET",
+      "salary": 3000,
+      "roster_slots": [
+        "PG",
+        "SG"
+      ],
+      "projection": 8.771,
+      "decision": "CONSIDER",
+      "reason": "Projection and salary remain in the viable pool.",
+      "actual_fantasy_points": 0.0,
+      "error": -8.771,
+      "played": true
+    },
+    {
+      "player": "Alijah Martin",
+      "team": "TOR",
+      "opponent": "LAC",
+      "salary": 3200,
+      "roster_slots": [
+        "SG"
+      ],
+      "projection": 9.238,
+      "decision": "CONSIDER",
+      "reason": "Projection and salary remain in the viable pool.",
+      "actual_fantasy_points": 20.1,
+      "error": 10.862,
+      "played": true
+    },
+    {
+      "player": "Isaiah Collier",
+      "team": "UTA",
+      "opponent": "BOS",
+      "salary": 3300,
+      "roster_slots": [
+        "PG"
+      ],
+      "projection": 9.479,
+      "decision": "CONSIDER",
+      "reason": "Projection and salary remain in the viable pool.",
+      "actual_fantasy_points": 22.2,
+      "error": 12.721,
+      "played": true
+    },
+    {
+      "player": "Kam Jones",
+      "team": "MIL",
+      "opponent": "PHI",
+      "salary": 3000,
+      "roster_slots": [
+        "PG",
+        "SG"
+      ],
+      "projection": 8.588,
+      "decision": "CONSIDER",
+      "reason": "Projection and salary remain in the viable pool.",
+      "actual_fantasy_points": 0.0,
+      "error": -8.588,
+      "played": false
+    },
+    {
+      "player": "Jamison Battle",
+      "team": "TOR",
+      "opponent": "LAC",
+      "salary": 4400,
+      "roster_slots": [
+        "PF",
+        "SF"
+      ],
+      "projection": 12.267,
+      "decision": "CONSIDER",
+      "reason": "Projection and salary remain in the viable pool.",
+      "actual_fantasy_points": 17.7,
+      "error": 5.433,
+      "played": true
+    },
+    {
+      "player": "Hugo Gonzalez",
+      "team": "BOS",
+      "opponent": "UTA",
+      "salary": 3100,
+      "roster_slots": [
+        "SG"
+      ],
+      "projection": 8.401,
+      "decision": "CONSIDER",
+      "reason": "Projection and salary remain in the viable pool.",
+      "actual_fantasy_points": 10.6,
+      "error": 2.199,
+      "played": true
+    },
+    {
+      "player": "Devin Carter",
+      "team": "BOS",
+      "opponent": "UTA",
+      "salary": 3000,
+      "roster_slots": [
+        "PG"
+      ],
+      "projection": 7.865,
+      "decision": "CONSIDER",
+      "reason": "Projection and salary remain in the viable pool.",
+      "actual_fantasy_points": 0.0,
+      "error": -7.865,
+      "played": false
+    },
+    {
+      "player": "Jevon Carter",
+      "team": "ORL",
+      "opponent": "DET",
+      "salary": 3000,
+      "roster_slots": [
+        "PG",
+        "SG"
+      ],
+      "projection": 7.543,
+      "decision": "CONSIDER",
+      "reason": "Projection and salary remain in the viable pool.",
+      "actual_fantasy_points": 1.2,
+      "error": -6.343,
+      "played": true
+    },
+    {
+      "player": "Rayan Rupert",
+      "team": "PHI",
+      "opponent": "MIL",
+      "salary": 3000,
+      "roster_slots": [
+        "SF",
+        "SG"
+      ],
+      "projection": 7.491,
+      "decision": "CONSIDER",
+      "reason": "Projection and salary remain in the viable pool.",
+      "actual_fantasy_points": 0.0,
+      "error": -7.491,
+      "played": true
+    },
+    {
+      "player": "Clint Capela",
+      "team": "HOU",
+      "opponent": "DAL",
+      "salary": 3600,
+      "roster_slots": [
+        "C"
+      ],
+      "projection": 8.7,
+      "decision": "CONSIDER",
+      "reason": "Projection and salary remain in the viable pool.",
+      "actual_fantasy_points": 0.0,
+      "error": -8.7,
+      "played": true
+    },
+    {
+      "player": "Mo Bamba",
+      "team": "UTA",
+      "opponent": "BOS",
+      "salary": 4000,
+      "roster_slots": [
+        "C"
+      ],
+      "projection": 9.325,
+      "decision": "CONSIDER",
+      "reason": "Projection and salary remain in the viable pool.",
+      "actual_fantasy_points": 25.3,
+      "error": 15.975,
+      "played": true
+    },
+    {
+      "player": "Jabari Walker",
+      "team": "PHI",
+      "opponent": "MIL",
+      "salary": 3300,
+      "roster_slots": [
+        "C"
+      ],
+      "projection": 7.633,
+      "decision": "CONSIDER",
+      "reason": "Projection and salary remain in the viable pool.",
+      "actual_fantasy_points": 0.0,
+      "error": -7.633,
+      "played": true
+    },
+    {
+      "player": "Noah Penda",
+      "team": "ORL",
+      "opponent": "DET",
+      "salary": 3000,
+      "roster_slots": [
+        "SF"
+      ],
+      "projection": 6.882,
+      "decision": "CONSIDER",
+      "reason": "Projection and salary remain in the viable pool.",
+      "actual_fantasy_points": 0.0,
+      "error": -6.882,
+      "played": false
+    },
+    {
+      "player": "Bogdan Bogdanovic",
+      "team": "HOU",
+      "opponent": "DAL",
+      "salary": 3500,
+      "roster_slots": [
+        "SF"
+      ],
+      "projection": 7.479,
+      "decision": "CONSIDER",
+      "reason": "Projection and salary remain in the viable pool.",
+      "actual_fantasy_points": 10.7,
+      "error": 3.221,
+      "played": true
+    },
+    {
+      "player": "Malachi Smith",
+      "team": "TOR",
+      "opponent": "LAC",
+      "salary": 3000,
+      "roster_slots": [
+        "PG",
+        "SG"
+      ],
+      "projection": 6.301,
+      "decision": "CONSIDER",
+      "reason": "Projection and salary remain in the viable pool.",
+      "actual_fantasy_points": 6.2,
+      "error": -0.101,
+      "played": true
+    },
+    {
+      "player": "Jonathan Isaac",
+      "team": "ORL",
+      "opponent": "DET",
+      "salary": 3000,
+      "roster_slots": [
+        "PF"
+      ],
+      "projection": 6.234,
+      "decision": "CONSIDER",
+      "reason": "Projection and salary remain in the viable pool.",
+      "actual_fantasy_points": 0.0,
+      "error": -6.234,
+      "played": false
+    },
+    {
+      "player": "Jae'sean Tate",
+      "team": "HOU",
+      "opponent": "DAL",
+      "salary": 3100,
+      "roster_slots": [
+        "PF",
+        "SF"
+      ],
+      "projection": 6.391,
+      "decision": "CONSIDER",
+      "reason": "Projection and salary remain in the viable pool.",
+      "actual_fantasy_points": 0.0,
+      "error": -6.391,
+      "played": true
+    },
+    {
+      "player": "Steven Adams",
+      "team": "HOU",
+      "opponent": "DAL",
+      "salary": 3500,
+      "roster_slots": [
+        "C"
+      ],
+      "projection": 6.955,
+      "decision": "CONSIDER",
+      "reason": "Projection and salary remain in the viable pool.",
+      "actual_fantasy_points": 14.2,
+      "error": 7.245,
+      "played": true
+    },
+    {
+      "player": "Jericho Sims",
+      "team": "MIL",
+      "opponent": "PHI",
+      "salary": 3600,
+      "roster_slots": [
+        "C"
+      ],
+      "projection": 6.908,
+      "decision": "CONSIDER",
+      "reason": "Projection and salary remain in the viable pool.",
+      "actual_fantasy_points": 10.8,
+      "error": 3.892,
+      "played": true
+    },
+    {
+      "player": "Cormac Ryan",
+      "team": "MIL",
+      "opponent": "PHI",
+      "salary": 3100,
+      "roster_slots": [
+        "PG",
+        "SG"
+      ],
+      "projection": 5.852,
+      "decision": "CONSIDER",
+      "reason": "Projection and salary remain in the viable pool.",
+      "actual_fantasy_points": 0.0,
+      "error": -5.852,
+      "played": true
+    },
+    {
+      "player": "Moussa Cisse",
+      "team": "DAL",
+      "opponent": "HOU",
+      "salary": 3000,
+      "roster_slots": [
+        "C"
+      ],
+      "projection": 5.462,
+      "decision": "CONSIDER",
+      "reason": "Projection and salary remain in the viable pool.",
+      "actual_fantasy_points": 35.9,
+      "error": 30.438,
+      "played": true
+    },
+    {
+      "player": "Justin Edwards",
+      "team": "PHI",
+      "opponent": "MIL",
+      "salary": 3000,
+      "roster_slots": [
+        "PF",
+        "SF"
+      ],
+      "projection": 5.355,
+      "decision": "CONSIDER",
+      "reason": "Projection and salary remain in the viable pool.",
+      "actual_fantasy_points": 5.9,
+      "error": 0.545,
+      "played": true
+    },
+    {
+      "player": "Mike Conley",
+      "team": "BOS",
+      "opponent": "UTA",
+      "salary": 3000,
+      "roster_slots": [
+        "PG"
+      ],
+      "projection": 5.32,
+      "decision": "CONSIDER",
+      "reason": "Projection and salary remain in the viable pool.",
+      "actual_fantasy_points": 0.0,
+      "error": -5.32,
+      "played": true
+    },
+    {
+      "player": "Isaiah Crawford",
+      "team": "HOU",
+      "opponent": "DAL",
+      "salary": 3100,
+      "roster_slots": [
+        "PF",
+        "SF"
+      ],
+      "projection": 5.2,
+      "decision": "CONSIDER",
+      "reason": "Projection and salary remain in the viable pool.",
+      "actual_fantasy_points": 0.0,
+      "error": -5.2,
+      "played": true
+    },
+    {
+      "player": "Colin Castleton",
+      "team": "ORL",
+      "opponent": "DET",
+      "salary": 3400,
+      "roster_slots": [
+        "C"
+      ],
+      "projection": 5.615,
+      "decision": "CONSIDER",
+      "reason": "Projection and salary remain in the viable pool.",
+      "actual_fantasy_points": 3.0,
+      "error": -2.615,
+      "played": true
+    },
+    {
+      "player": "Tacko Fall",
+      "team": "PHI",
+      "opponent": "MIL",
+      "salary": 3000,
+      "roster_slots": [
+        "C"
+      ],
+      "projection": 4.872,
+      "decision": "CONSIDER",
+      "reason": "Projection and salary remain in the viable pool.",
+      "actual_fantasy_points": 0.0,
+      "error": -4.872,
+      "played": false
+    },
+    {
+      "player": "Caris LeVert",
+      "team": "MIL",
+      "opponent": "PHI",
+      "salary": 3200,
+      "roster_slots": [
+        "PG",
+        "SG"
+      ],
+      "projection": 5.091,
+      "decision": "CONSIDER",
+      "reason": "Projection and salary remain in the viable pool.",
+      "actual_fantasy_points": 3.9,
+      "error": -1.191,
+      "played": true
+    },
+    {
+      "player": "Taurean Prince",
+      "team": "DET",
+      "opponent": "ORL",
+      "salary": 3000,
+      "roster_slots": [
+        "PF"
+      ],
+      "projection": 4.73,
+      "decision": "CONSIDER",
+      "reason": "Projection and salary remain in the viable pool.",
+      "actual_fantasy_points": 0.0,
+      "error": -4.73,
+      "played": false
+    },
+    {
+      "player": "Chaz Lanier",
+      "team": "DET",
+      "opponent": "ORL",
+      "salary": 3000,
+      "roster_slots": [
+        "SG"
+      ],
+      "projection": 4.591,
+      "decision": "CONSIDER",
+      "reason": "Projection and salary remain in the viable pool.",
+      "actual_fantasy_points": 0.0,
+      "error": -4.591,
+      "played": true
+    },
+    {
+      "player": "Ron Harper Jr",
+      "team": "BOS",
+      "opponent": "UTA",
+      "salary": 3000,
+      "roster_slots": [
+        "SF",
+        "SG"
+      ],
+      "projection": 4.107,
+      "decision": "CONSIDER",
+      "reason": "Projection and salary remain in the viable pool.",
+      "actual_fantasy_points": 5.0,
+      "error": 0.893,
+      "played": true
+    },
+    {
+      "player": "Isaac Jones",
+      "team": "DET",
+      "opponent": "ORL",
+      "salary": 3000,
+      "roster_slots": [
+        "C",
+        "PF"
+      ],
+      "projection": 4.027,
+      "decision": "CONSIDER",
+      "reason": "Projection and salary remain in the viable pool.",
+      "actual_fantasy_points": 0.0,
+      "error": -4.027,
+      "played": true
+    },
+    {
+      "player": "Kyle Filipowski",
+      "team": "UTA",
+      "opponent": "BOS",
+      "salary": 3000,
+      "roster_slots": [
+        "C"
+      ],
+      "projection": 4.024,
+      "decision": "CONSIDER",
+      "reason": "Projection and salary remain in the viable pool.",
+      "actual_fantasy_points": 8.6,
+      "error": 4.576,
+      "played": true
+    },
+    {
+      "player": "Caleb Love",
+      "team": "PHI",
+      "opponent": "MIL",
+      "salary": 3000,
+      "roster_slots": [
+        "PG",
+        "SG"
+      ],
+      "projection": 3.987,
+      "decision": "CONSIDER",
+      "reason": "Projection and salary remain in the viable pool.",
+      "actual_fantasy_points": 0.0,
+      "error": -3.987,
+      "played": true
+    },
+    {
+      "player": "Oscar Tshiebwe",
+      "team": "HOU",
+      "opponent": "DAL",
+      "salary": 3000,
+      "roster_slots": [
+        "C"
+      ],
+      "projection": 3.897,
+      "decision": "CONSIDER",
+      "reason": "Projection and salary remain in the viable pool.",
+      "actual_fantasy_points": 0.0,
+      "error": -3.897,
+      "played": false
+    },
+    {
+      "player": "Jett Howard",
+      "team": "DAL",
+      "opponent": "HOU",
+      "salary": 3000,
+      "roster_slots": [
+        "SG"
+      ],
+      "projection": 3.57,
+      "decision": "CONSIDER",
+      "reason": "Projection and salary remain in the viable pool.",
+      "actual_fantasy_points": 0.0,
+      "error": -3.57,
+      "played": false
+    },
+    {
+      "player": "Alex Morales",
+      "team": "ORL",
+      "opponent": "DET",
+      "salary": 3000,
+      "roster_slots": [
+        "PG",
+        "SG"
+      ],
+      "projection": 3.562,
+      "decision": "CONSIDER",
+      "reason": "Projection and salary remain in the viable pool.",
+      "actual_fantasy_points": 0.0,
+      "error": -3.562,
+      "played": true
+    },
+    {
+      "player": "Amari Williams",
+      "team": "BOS",
+      "opponent": "UTA",
+      "salary": 3000,
+      "roster_slots": [
+        "C"
+      ],
+      "projection": 3.446,
+      "decision": "CONSIDER",
+      "reason": "Projection and salary remain in the viable pool.",
+      "actual_fantasy_points": 0.0,
+      "error": -3.446,
+      "played": true
+    },
+    {
+      "player": "Kyle Anderson",
+      "team": "TOR",
+      "opponent": "LAC",
+      "salary": 3000,
+      "roster_slots": [
+        "PF"
+      ],
+      "projection": 3.323,
+      "decision": "CONSIDER",
+      "reason": "Projection and salary remain in the viable pool.",
+      "actual_fantasy_points": 0.0,
+      "error": -3.323,
+      "played": true
+    },
+    {
+      "player": "Harrison Ingram",
+      "team": "UTA",
+      "opponent": "BOS",
+      "salary": 3000,
+      "roster_slots": [
+        "SF"
+      ],
+      "projection": 3.042,
+      "decision": "CONSIDER",
+      "reason": "Projection and salary remain in the viable pool.",
+      "actual_fantasy_points": 0.0,
+      "error": -3.042,
+      "played": true
+    },
+    {
+      "player": "Marcus Sasser",
+      "team": "DAL",
+      "opponent": "HOU",
+      "salary": 3000,
+      "roster_slots": [
+        "PG"
+      ],
+      "projection": 2.956,
+      "decision": "CONSIDER",
+      "reason": "Projection and salary remain in the viable pool.",
+      "actual_fantasy_points": 36.2,
+      "error": 33.244,
+      "played": true
+    }
+  ],
+  "limitations": [
+    "Results are graded against the research scoring profile; this is not contest ROI.",
+    "Players absent from a completed team game are treated as zero fantasy points."
+  ]
+}

@@ -1,17 +1,51 @@
 {
   "contract": "dfsrase-public-slate-v1",
-  "generated_at": "2027-01-01T23:30:13.500605+00:00",
-  "run_date": "2027-01-01",
-  "window": "final",
+  "generated_at": "2027-01-02T09:05:05.347286+00:00",
+  "run_date": "2027-01-02",
+  "window": "early",
   "version": 1,
-  "as_of_timestamp": "2027-01-01T23:30:13.493324+00:00",
-  "previous_night": null,
+  "as_of_timestamp": "2027-01-02T09:05:05.339975+00:00",
+  "previous_night": {
+    "contract": "dfsrase-public-results-v1",
+    "slate_date": "2027-01-01",
+    "graded_window": "final",
+    "graded_at": "2027-01-02T09:05:01.677268+00:00",
+    "coverage": {
+      "board_rows": 140,
+      "completed_teams": 12
+    },
+    "summary": {
+      "mae": 11.855,
+      "mean_error_actual_minus_projection": -6.165,
+      "best_actual_player": "Collin Murray-Boyles",
+      "best_actual_fantasy_points": 64.0
+    },
+    "featured_result": {
+      "player": "Collin Murray-Boyles",
+      "team": "TOR",
+      "projection": 36.199,
+      "actual_fantasy_points": 64.0,
+      "error": 27.801,
+      "played": true,
+      "decision": "CONSIDER",
+      "salary": 7400,
+      "roster_slots": [
+        "C",
+        "PF"
+      ],
+      "player_status": "unknown"
+    },
+    "limitations": [
+      "Results are graded against the research scoring profile; this is not contest ROI.",
+      "Players absent from a completed team game are treated as zero fantasy points."
+    ]
+  },
   "status": "ready",
   "model_version": "dailyengine-v3-historical-context-depth-chart",
-  "dbb2_artifact_id": "2027-01-01-dailyengine-v3-historical-context-depth-chart",
+  "dbb2_artifact_id": "2027-01-02-dailyengine-v3-historical-context-depth-chart",
   "runtime_provenance": {
     "repository": "DFSRase",
-    "git_commit": "1cd52ce00ba40aff68986560f8c3a8f10df21728",
+    "git_commit": "3e8fdde5df0dd298a738f825ddc4bc51d02eaa13",
     "git_ref": "origin/main",
     "code_worktree_clean": true,
     "generated_changes_present": true,
@@ -21,37 +55,37 @@
   "slate_name": null,
   "free_preview": [
     {
-      "player": "Goga Bitadze",
-      "team": "ORL",
+      "player": "Jalen Williams",
+      "team": "OKC",
       "salary": 3000,
       "decision": "PLAY",
       "reason": "Strong projected fantasy points per $1,000."
     },
     {
-      "player": "Kyle Kuzma",
-      "team": "MIL",
-      "salary": 4800,
-      "decision": "PLAY",
-      "reason": "Strong projected fantasy points per $1,000."
-    },
-    {
-      "player": "Cooper Flagg",
-      "team": "DAL",
-      "salary": 12000,
-      "decision": "PLAY",
-      "reason": "Strong projected fantasy points per $1,000."
-    },
-    {
-      "player": "Jordan Miller",
-      "team": "LAC",
+      "player": "Ajay Mitchell",
+      "team": "OKC",
       "salary": 3000,
       "decision": "PLAY",
       "reason": "Strong projected fantasy points per $1,000."
     },
     {
-      "player": "Kel'el Ware",
-      "team": "MIL",
-      "salary": 7300,
+      "player": "Chet Holmgren",
+      "team": "OKC",
+      "salary": 6000,
+      "decision": "PLAY",
+      "reason": "Strong projected fantasy points per $1,000."
+    },
+    {
+      "player": "Quenton Jackson",
+      "team": "IND",
+      "salary": 3000,
+      "decision": "PLAY",
+      "reason": "Strong projected fantasy points per $1,000."
+    },
+    {
+      "player": "Rudy Gobert",
+      "team": "MIN",
+      "salary": 6900,
       "decision": "PLAY",
       "reason": "Strong projected fantasy points per $1,000."
     }
@@ -59,7 +93,7 @@
   "freshness": {
     "eligible": true,
     "reason": null,
-    "evaluated_at": "2027-01-01T18:30:13.500553-05:00"
+    "evaluated_at": "2027-01-02T04:05:05.347240-05:00"
   },
   "limitations": [
     "DFSRase is decision support and lineup construction, not a profit guarantee.",

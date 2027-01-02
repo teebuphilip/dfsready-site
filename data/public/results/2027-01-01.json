@@ -1,0 +1,35 @@
+{
+  "contract": "dfsrase-public-results-v1",
+  "slate_date": "2027-01-01",
+  "graded_window": "final",
+  "graded_at": "2027-01-02T09:05:01.677268+00:00",
+  "coverage": {
+    "board_rows": 140,
+    "completed_teams": 12
+  },
+  "summary": {
+    "mae": 11.855,
+    "mean_error_actual_minus_projection": -6.165,
+    "best_actual_player": "Collin Murray-Boyles",
+    "best_actual_fantasy_points": 64.0
+  },
+  "featured_result": {
+    "player": "Collin Murray-Boyles",
+    "team": "TOR",
+    "projection": 36.199,
+    "actual_fantasy_points": 64.0,
+    "error": 27.801,
+    "played": true,
+    "decision": "CONSIDER",
+    "salary": 7400,
+    "roster_slots": [
+      "C",
+      "PF"
+    ],
+    "player_status": "unknown"
+  },
+  "limitations": [
+    "Results are graded against the research scoring profile; this is not contest ROI.",
+    "Players absent from a completed team game are treated as zero fantasy points."
+  ]
+}

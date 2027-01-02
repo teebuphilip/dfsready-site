@@ -4,6 +4,19 @@
   "download": "final-board-history.csv",
   "dates": [
     {
+      "slate_date": "2027-01-01",
+      "status": "graded",
+      "version": 1,
+      "summary": {
+        "mae": 11.855,
+        "mean_error_actual_minus_projection": -6.165,
+        "best_actual_player": "Collin Murray-Boyles",
+        "best_actual_fantasy_points": 64.0
+      },
+      "player_count": 140,
+      "path": "2027-01-01.json"
+    },
+    {
       "slate_date": "2026-12-31",
       "status": "graded",
       "version": 1,
@@ -119,19 +132,6 @@
       },
       "player_count": 80,
       "path": "2026-12-22.json"
-    },
-    {
-      "slate_date": "2026-12-21",
-      "status": "graded",
-      "version": 1,
-      "summary": {
-        "mae": 10.223,
-        "mean_error_actual_minus_projection": -4.086,
-        "best_actual_player": "LaMelo Ball",
-        "best_actual_fantasy_points": 60.3
-      },
-      "player_count": 223,
-      "path": "2026-12-21.json"
     }
   ],
   "limitations": [
